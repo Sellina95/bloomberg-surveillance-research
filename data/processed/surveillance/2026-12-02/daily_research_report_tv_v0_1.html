@@ -1,0 +1,2438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="robots" content="noindex, nofollow">
+
+<meta name="viewport"
+      content="width=device-width,
+               initial-scale=1.0">
+
+<title>
+Independent Market Research — 2026-12-02
+</title>
+
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #111214;
+    --panel: #191a1d;
+    --panel-2: #151619;
+    --panel-3: #202125;
+    --line: #303136;
+    --text: #f1f1ee;
+    --muted: #96979b;
+    --amber: #f2a23a;
+    --amber-soft: #c9852c;
+    --green: #72c7a7;
+    --red: #e46f6f;
+    --blue: #7fa9d8;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(
+            circle at 50% -10%,
+            #292b2f 0%,
+            #151619 35%,
+            #0d0e10 100%
+        );
+    color: var(--text);
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+    font-size: 14px;
+}
+
+.page {
+    max-width: 1420px;
+    margin: 0 auto;
+    padding: 28px 24px 60px;
+}
+
+.tv {
+    background: #17181b;
+    border: 1px solid #303136;
+    border-radius: 12px;
+    padding: 0;
+    box-shadow:
+        0 22px 60px rgba(0,0,0,.45),
+        inset 0 1px 0 rgba(255,255,255,.04);
+    overflow: hidden;
+}
+
+.research-hero {
+    position: relative;
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 18px;
+    margin-bottom: 18px;
+    background: #111;
+}
+
+.research-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 68%;
+}
+
+.research-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(5, 10, 18, 0.78) 0%,
+        rgba(5, 10, 18, 0.35) 52%,
+        rgba(5, 10, 18, 0.10) 100%
+    );
+}
+
+.research-hero-content {
+    position: absolute;
+    left: 34px;
+    bottom: 34px;
+    z-index: 2;
+}
+
+.research-hero-kicker {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    margin-bottom: 8px;
+}
+
+.research-hero-title {
+    font-size: clamp(24px, 3vw, 38px);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.research-hero-credit {
+    position: absolute;
+    right: 16px;
+    bottom: 12px;
+    z-index: 2;
+    font-size: 10px;
+    opacity: 0.72;
+}
+
+.tv-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 48px;
+    padding: 0 18px;
+    background: linear-gradient(180deg,#222327,#18191c);
+    border-bottom: 1px solid #333438;
+}
+
+.brand {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    color: #f4f4f1;
+}
+
+.live {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    color: var(--amber);
+}
+
+.top-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    padding: 3px;
+    background: #111214;
+    border: 1px solid #34353a;
+    border-radius: 6px;
+}
+
+.lang-option {
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .6px;
+}
+
+.lang-active {
+    background: var(--amber);
+    color: #111214;
+}
+
+.lang-disabled {
+    color: #626368;
+    cursor: not-allowed;
+}
+
+.calendar-control {
+    position: relative;
+}
+
+.calendar-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 29px;
+    padding: 5px 9px;
+    background: #17181b;
+    border: 1px solid #3a3b40;
+    border-radius: 6px;
+    color: #dededb;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    cursor: pointer;
+}
+
+.calendar-button:hover {
+    border-color: var(--amber-soft);
+    color: var(--amber);
+}
+
+.calendar-icon {
+    font-size: 13px;
+}
+
+.calendar-panel {
+    display: none;
+    position: absolute;
+    top: calc(100% + 9px);
+    right: 0;
+    z-index: 100;
+    width: 270px;
+    padding: 14px;
+    background: #151619;
+    border: 1px solid #3a3b40;
+    border-radius: 8px;
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.55);
+}
+
+.calendar-control.open
+.calendar-panel {
+    display: block;
+}
+
+.nav-month + .nav-month {
+    margin-top: 14px;
+    padding-top: 13px;
+    border-top: 1px solid #303136;
+}
+
+.nav-month-label {
+    margin-bottom: 10px;
+    color: var(--amber);
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.nav-date-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(7,1fr);
+    gap: 5px;
+}
+
+.nav-date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1;
+    border: 1px solid #303136;
+    border-radius: 5px;
+    background: #1d1e22;
+    color: #bdbec1;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 9px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nav-date:hover {
+    border-color: var(--amber-soft);
+    color: var(--amber);
+    background: #24211c;
+}
+
+.nav-date-current {
+    background: var(--amber);
+    border-color: var(--amber);
+    color: #111214;
+}
+
+.nav-date-current:hover {
+    color: #111214;
+}
+
+.nav-date-cell {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.nav-date-cell .nav-date {
+    width: 100%;
+}
+
+.nav-ko-unavailable {
+    display: block;
+    white-space: nowrap;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 7px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.4px;
+    color: #777a80;
+    opacity: 0.8;
+}
+
+.screen {
+    position: relative;
+    background: linear-gradient(135deg,#17191b,#101113);
+    min-height: 220px;
+    padding: 30px 34px;
+    border-bottom: 1px solid #303136;
+}
+
+.screen-label {
+    color: var(--amber);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.6px;
+    margin-bottom: 12px;
+}
+
+.screen h1 {
+    margin: 0;
+    font-size: 38px;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+}
+
+.date {
+    margin-top: 10px;
+    color: var(--muted);
+    font-family: ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size: 12px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 28px;
+}
+
+.knob {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #67686b;
+}
+
+.status {
+    margin-left: 12px;
+    color: var(--green);
+    font-family: ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.content {
+    margin-top: 18px;
+}
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.16);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    color: #e8e8e5;
+    margin-bottom: 16px;
+}
+
+.section-title::before {
+    content: "";
+    width: 3px;
+    height: 14px;
+    background: var(--amber);
+    border-radius: 2px;
+}
+
+.executive {
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+.executive ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.executive li {
+    margin-bottom: 9px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.market-card {
+    position: relative;
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 17px;
+    min-height: 190px;
+}
+
+.market-card::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 12px;
+    bottom: 12px;
+    width: 2px;
+    background: var(--amber-soft);
+    opacity: .75;
+}
+
+.market-card .section-title {
+    padding-left: 8px;
+}
+
+.summary {
+    color: #c8c9cb;
+    line-height: 1.55;
+    margin: 0 0 14px;
+}
+
+h4 {
+    margin: 16px 0 7px;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+    color: var(--amber);
+}
+
+.market-card ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.market-card li {
+    margin-bottom: 7px;
+    color: #d9d9d7;
+    line-height: 1.45;
+}
+
+.macro-card {
+    background: var(--panel-2);
+    border: 1px solid #292a2e;
+    border-radius: 8px;
+    padding: 17px;
+    margin-top: 10px;
+}
+
+.macro-card h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    color: #f0f0ed;
+}
+
+.macro-card p {
+    color: #c6c7c9;
+    line-height: 1.55;
+}
+
+.guest-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 12px 0;
+}
+
+.guest {
+    display: inline-block;
+    padding: 4px 8px;
+    border: 1px solid #3a3b3f;
+    border-radius: 4px;
+    background: #222327;
+    color: #c5c6c8;
+    font-family: ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size: 10px;
+}
+
+.evidence {
+    display: flex;
+    gap: 10px;
+    padding: 9px 10px;
+    margin-top: 6px;
+    background: #111214;
+    border: 1px solid #292a2d;
+    border-left: 2px solid var(--green);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.timestamp {
+    flex: 0 0 auto;
+    color: var(--green);
+    font-family: ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size: 10px;
+}
+
+.insight,
+.conflict,
+.risk {
+    border-radius: 7px;
+    padding: 14px 16px;
+    margin-bottom: 8px;
+    line-height: 1.55;
+}
+
+.insight {
+    background: #151c19;
+    border: 1px solid #293a34;
+    border-left: 3px solid var(--green);
+}
+
+.conflict {
+    background: #1b1815;
+    border: 1px solid #3c3025;
+    border-left: 3px solid var(--amber);
+}
+
+.risk {
+    background: #1c1617;
+    border: 1px solid #40292b;
+    border-left: 3px solid var(--red);
+}
+
+.small {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.provenance-block {
+    margin-top: 11px;
+    padding-top: 9px;
+    border-top: 1px solid #2c2d31;
+}
+
+.prov-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 7px;
+}
+
+.prov-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 20px;
+    padding: 3px 7px;
+    border-radius: 4px;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .5px;
+}
+
+.prov-approved {
+    color: var(--green);
+    background: #14231e;
+    border: 1px solid #2e5547;
+}
+
+.prov-review {
+    color: var(--amber);
+    background: #261e14;
+    border: 1px solid #634826;
+}
+
+.prov-type {
+    color: #b9c9dc;
+    background: #171d24;
+    border: 1px solid #344252;
+}
+
+.prov-warning {
+    margin: 7px 0;
+    padding: 7px 9px;
+    border-left: 2px solid var(--amber);
+    background: #211b14;
+    color: var(--amber);
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .6px;
+}
+
+.provenance-details {
+    margin-top: 6px;
+}
+
+.provenance-details summary {
+    cursor: pointer;
+    color: #9fa8b4;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    user-select: none;
+}
+
+.provenance-details summary:hover {
+    color: var(--text);
+}
+
+.claim-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 9px;
+}
+
+.claim-id {
+    display: inline-block;
+    padding: 4px 7px;
+    border: 1px solid #353b43;
+    border-radius: 4px;
+    background: #121519;
+    color: #aeb8c4;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 9px;
+}
+
+.prov-note {
+    margin-top: 8px;
+    color: #73777e;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.conflict-view {
+    margin-top: 10px;
+}
+
+.takeaway-item {
+    margin-bottom: 12px;
+}
+
+.action {
+    display: flex;
+    gap: 14px;
+    padding: 15px;
+    background: #171a18;
+    border: 1px solid #304238;
+    border-radius: 8px;
+    margin-bottom: 9px;
+}
+
+.action-number {
+    flex: 0 0 auto;
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 5px;
+    background: var(--amber);
+    color: #17120b;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.action p {
+    margin: 7px 0;
+    color: #b9babd;
+    line-height: 1.5;
+}
+
+.monitor {
+    color: var(--green);
+    font-family: ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size: 10px;
+    letter-spacing: .4px;
+}
+
+.
+footer {
+    text-align: center;
+    color: #66686d;
+    font-size: 10px;
+    padding: 26px;
+}
+
+.footer-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--green);
+    font-family: ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size: 10px;
+    letter-spacing: .4px;
+    text-decoration: none;
+}
+
+.footer-link + .footer-link {
+    margin-left: 18px;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 1000px) {
+    .grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .page {
+        padding: 12px;
+    }
+
+    .tv-top {
+        align-items: flex-start;
+        gap: 12px;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .top-actions {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .calendar-panel {
+        position: fixed;
+        top: 70px;
+        left: 12px;
+        right: 12px;
+        width: auto;
+    }
+
+    .screen {
+        padding: 24px;
+    }
+
+    .screen h1 {
+        font-size: 30px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+
+
+
+<style id="publication-status-nav-style">
+.nav-date-cell {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.nav-date-cell .nav-date {
+    width: 100%;
+}
+
+.nav-ko-unavailable {
+    display: block;
+    white-space: nowrap;
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        monospace;
+    font-size: 7px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.4px;
+    color: #777a80;
+    opacity: 0.8;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="page">
+
+
+<div class="tv">
+
+    <section class="research-hero" aria-label="Independent Market Research">
+        <img
+            class="research-hero-image"
+            src="../assets/wall-street-roberto-junior-unsplash.jpg"
+            alt="Wall Street street sign in New York"
+        >
+        <div class="research-hero-overlay"></div>
+
+        <div class="research-hero-content">
+            <div class="research-hero-kicker">📺 INDEPENDENT MARKET RESEARCH</div>
+            <div class="research-hero-title">Markets, Macro & Capital Flows</div>
+        </div>
+
+        <div class="research-hero-credit">
+            Photo by Roberto Junior on Unsplash
+        </div>
+    </section>
+
+    <div class="tv-top">
+
+        <div class="brand">
+            INDEPENDENT MARKET RESEARCH · SURVEILLANCE DESK
+        </div>
+
+        <div class="top-actions">
+
+            <div class="live">
+                ● DAILY RESEARCH
+            </div>
+
+            <div
+                class="calendar-control"
+                id="calendarControl"
+            >
+
+                <button
+                    class="calendar-button"
+                    id="calendarButton"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="calendarPanel"
+                >
+                    <span class="calendar-icon">
+                        ▦
+                    </span>
+
+                    <span>
+                        2026-12-02
+                    </span>
+                </button>
+
+                <div
+                    class="calendar-panel"
+                    id="calendarPanel"
+                >
+
+            <div class="nav-month">
+
+                <div class="nav-month-label">
+                    DEC 2026
+                </div>
+
+                <div class="nav-date-grid">
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-12-01/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-12-01"
+                    >
+                        01
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date nav-date-current"
+                        href="../2026-12-02/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-12-02"
+                    >
+                        02
+                    </a>
+
+                </div>
+
+                </div>
+
+            </div>
+
+            <div class="nav-month">
+
+                <div class="nav-month-label">
+                    NOV 2026
+                </div>
+
+                <div class="nav-date-grid">
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-02/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-02"
+                    >
+                        02
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-03/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-03"
+                    >
+                        03
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-05/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-05"
+                    >
+                        05
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-06/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-06"
+                    >
+                        06
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-09/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-09"
+                    >
+                        09
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-10/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-10"
+                    >
+                        10
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-11/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-11"
+                    >
+                        11
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-12/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-12"
+                    >
+                        12
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-13/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-13"
+                    >
+                        13
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-16/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-16"
+                    >
+                        16
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-17/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-17"
+                    >
+                        17
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-18/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-18"
+                    >
+                        18
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-19/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-19"
+                    >
+                        19
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-23/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-23"
+                    >
+                        23
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-24/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-24"
+                    >
+                        24
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-27/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-27"
+                    >
+                        27
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-11-30/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-11-30"
+                    >
+                        30
+                    </a>
+
+                </div>
+
+                </div>
+
+            </div>
+
+            <div class="nav-month">
+
+                <div class="nav-month-label">
+                    OCT 2026
+                </div>
+
+                <div class="nav-date-grid">
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-01/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-01"
+                    >
+                        01
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-02/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-02"
+                    >
+                        02
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-05/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-05"
+                    >
+                        05
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-06/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-06"
+                    >
+                        06
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-07/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-07"
+                    >
+                        07
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-08/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-08"
+                    >
+                        08
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-09/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-09"
+                    >
+                        09
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-12/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-12"
+                    >
+                        12
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-13/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-13"
+                    >
+                        13
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-14/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-14"
+                    >
+                        14
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-15/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-15"
+                    >
+                        15
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-16/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-16"
+                    >
+                        16
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-19/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-19"
+                    >
+                        19
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-20/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-20"
+                    >
+                        20
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-21/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-21"
+                    >
+                        21
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-22/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-22"
+                    >
+                        22
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-23/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-23"
+                    >
+                        23
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-27/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-27"
+                    >
+                        27
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-28/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-28"
+                    >
+                        28
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-29/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-29"
+                    >
+                        29
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-10-30/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-10-30"
+                    >
+                        30
+                    </a>
+
+                </div>
+
+                </div>
+
+            </div>
+
+            <div class="nav-month">
+
+                <div class="nav-month-label">
+                    SEP 2026
+                </div>
+
+                <div class="nav-date-grid">
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-01/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-01"
+                    >
+                        01
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-02/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-02"
+                    >
+                        02
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-03/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-03"
+                    >
+                        03
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-04/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-04"
+                    >
+                        04
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-08/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-08"
+                    >
+                        08
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-09/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-09"
+                    >
+                        09
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-10/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-10"
+                    >
+                        10
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-11/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-11"
+                    >
+                        11
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-14/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-14"
+                    >
+                        14
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-15/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-15"
+                    >
+                        15
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-16/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-16"
+                    >
+                        16
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-17/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-17"
+                    >
+                        17
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-18/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-18"
+                    >
+                        18
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-21/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-21"
+                    >
+                        21
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-22/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-22"
+                    >
+                        22
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-23/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-23"
+                    >
+                        23
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-24/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-24"
+                    >
+                        24
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-25/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-25"
+                    >
+                        25
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-28/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-28"
+                    >
+                        28
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-29/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-29"
+                    >
+                        29
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-09-30/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-09-30"
+                    >
+                        30
+                    </a>
+
+                </div>
+
+                </div>
+
+            </div>
+
+            <div class="nav-month">
+
+                <div class="nav-month-label">
+                    AUG 2026
+                </div>
+
+                <div class="nav-date-grid">
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-14/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-14"
+                    >
+                        14
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-18/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-18"
+                    >
+                        18
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-19/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-19"
+                    >
+                        19
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-20/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-20"
+                    >
+                        20
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-24/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-24"
+                    >
+                        24
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-25/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-25"
+                    >
+                        25
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-26/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-26"
+                    >
+                        26
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-27/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-27"
+                    >
+                        27
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-28/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-28"
+                    >
+                        28
+                    </a>
+
+                </div>
+
+                <div class="nav-date-cell">
+                    <a
+                        class="nav-date"
+                        href="../2026-08-31/daily_research_report_tv_v0_1.html?desk=v0_3-1f2fda382939"
+                        aria-label="2026-08-31"
+                    >
+                        31
+                    </a>
+
+                </div>
+
+                </div>
+
+            </div>
+
+                </div>
+
+            </div>
+
+            <div class="language-switch"
+                aria-label="Report language"
+            >
+                <span
+                    class="lang-option lang-active"
+                >
+                    EN
+                </span>
+
+                <a
+                    class="lang-option"
+                    href="daily_research_report_tv_ko_v0_1.html?desk=v0_3-1f2fda382939"
+                >
+                    한국어
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="screen">
+
+        <div class="screen-label">
+            GLOBAL MARKET RESEARCH
+        </div>
+
+        <h1>
+            Daily Market Brief
+        </h1>
+
+        <div class="date">
+            2026-12-02
+        </div>
+
+        <div class="controls">
+
+            <span class="knob"></span>
+            <span class="knob"></span>
+            <span class="knob"></span>
+
+            <span class="status">
+                EVIDENCE GROUNDED · RESEARCH ONLY
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="content">
+
+<section class="card">
+
+    <div class="section-title">
+        EXECUTIVE SUMMARY
+    </div>
+
+    <div class="executive">
+        <ul>
+            <li>Equity markets and tech valuations are experiencing significant volatility and de-rating, driven by technical positioning, year-end unwinds, and growing regulatory and competitive scrutiny over the semiconductor and AI buildouts.</li><li>Macroeconomic indicators continue to display surprising resilience and persistent core inflation inertia, prompting debate over whether the Federal Reserve will need to maintain a higher-for-longer policy stance or hike rates further.</li><li>Structural risks in the tech sector, including heavy investment grade debt supply for AI infrastructure and leveraged semiconductor ETF concentrations, contrast with strong corporate fundamentals and low cross-stock correlations.</li>
+        </ul>
+    </div>
+
+</section>
+
+
+<section class="card">
+
+    <div class="section-title">
+        MACRO THEMES
+    </div>
+
+
+        <div class="macro-card">
+            <h3>Economic Resilience vs. Sticky Inflation</h3>
+
+            <div class="small">
+                SOURCE-DERIVED SYNTHESIS · PARAPHRASED
+            </div>
+
+            <p>
+                U.S. macroeconomic data continues to point to strong growth, robust retail sales, and solid employment gains, but this strength is accompanied by core inflation inertia that may keep interest rates elevated.
+            </p>
+
+            <div class="guest-row">
+                <span class="guest">Jayati Bharadwaj, TD Securities</span> <span class="guest">Jeanne Sun, Citi Wealth</span> <span class="guest">Innes McFee, Oxford Economics</span> <span class="guest">Michael McKee</span> <span class="guest">William Dudley, Former NY Fed President</span> <span class="guest">Peter Oppenheimer, Goldman Sachs</span>
+            </div>
+
+
+        </div>
+
+        <div class="macro-card">
+            <h3>Semiconductor Scrutiny and Competitive Pressures</h3>
+
+            <div class="small">
+                SOURCE-DERIVED SYNTHESIS · PARAPHRASED
+            </div>
+
+            <p>
+                The hardware backbone of the AI trade faces mounting political pressure, congressional investigations, export control concerns, and alternative competition from low-cost international compute.
+            </p>
+
+            <div class="guest-row">
+                <span class="guest">Keith Lerner, Truist</span> <span class="guest">George Pollack, Signum Global</span> <span class="guest">Mitchell Green, Lead Edge Capital</span> <span class="guest">Henrietta Treyz, Veda Partners</span> <span class="guest">Peter Tchir, Academy Securities</span>
+            </div>
+
+
+        </div>
+
+        <div class="macro-card">
+            <h3>Corporate Debt Supply and Market Mechanics</h3>
+
+            <div class="small">
+                SOURCE-DERIVED SYNTHESIS · PARAPHRASED
+            </div>
+
+            <p>
+                Heavy corporate bond issuance—particularly for AI infrastructure—alongside leveraged ETF positioning introduces mechanical risks and market bifurcation between AI and non-AI assets.
+            </p>
+
+            <div class="guest-row">
+                <span class="guest">Matt Brill, Invesco</span> <span class="guest">Peter Tchir, Academy Securities</span>
+            </div>
+
+
+        </div>
+
+
+</section>
+
+
+<div class="grid">
+
+
+    <section class="market-card">
+        <div class="section-title">
+            RATES / BONDS
+        </div>
+
+        <p class="summary">
+            Fixed-income markets face heavy supply pressures from record investment grade issuance and AI-related debt, while sticky core inflation challenges expectations of imminent monetary easing.
+        </p>
+
+        <h4>KEY VIEWS</h4>
+        <ul>
+            <li>High-quality long-duration bonds successfully act as an effective portfolio buffer and hedge during equity and tech sector corrections.</li><li>Investment grade bond supply remains exceptionally heavy, with AA-rated spreads widening toward single-A levels due to supply concentration in the AA bucket.</li><li>Core inflation inertia and strong economic data suggest the Federal Reserve may need to pause at high rate levels for an extended period or potentially hike rates further than currently priced.</li>
+        </ul>
+
+        <h4>RISKS</h4>
+        <ul>
+            <li>Substantial corporate debt issuance required to fund AI infrastructure could drive credit spreads wider.</li><li>Persistent inflation inertia could force fixed-income markets to reprice for a higher-for-longer rate trajectory well into 2028.</li>
+        </ul>
+    </section>
+
+
+
+    <section class="market-card">
+        <div class="section-title">
+            USD / FX
+        </div>
+
+        <p class="summary">
+            The U.S. dollar has been supported by strong carry, solid domestic growth, and foreign inflows into the AI trade, but remains vulnerable to potential growth shocks.
+        </p>
+
+        <h4>KEY VIEWS</h4>
+        <ul>
+            <li>The dollar&#x27;s recent strength is backed by a trifecta of strong carry, robust economic growth, and ongoing demand tied to the AI equity trade.</li><li>Any meaningful wobble in the AI sector could trigger a risk-off environment, lower yield expectations, and a more dovish Federal Reserve, eroding the pillars currently supporting dollar strength.</li>
+        </ul>
+
+        <h4>RISKS</h4>
+        <ul>
+            <li>Stretched positioning in currency markets makes the dollar susceptible to sharp reversals if growth expectations moderate or AI-related capital expenditures slow.</li>
+        </ul>
+    </section>
+
+
+
+    <section class="market-card">
+        <div class="section-title">
+            EQUITIES
+        </div>
+
+        <p class="summary">
+            Equity markets are digesting sharp valuation de-ratings and technical volatility, with stock correlations falling to low levels that emphasize idiosyncratic stock-picking over broad beta.
+        </p>
+
+        <h4>KEY VIEWS</h4>
+        <ul>
+            <li>Technology and semiconductor forward P/Es have contracted significantly, pricing in a high degree of regulatory fear and lower earnings expectations.</li><li>Market pullbacks are viewed primarily as technical positioning and year-end unwinds rather than a collapse in underlying corporate fundamentals or macro strength.</li><li>Global GDP growth is projected to remain steady around 2.8%, creating a constructive environment for risk assets despite decelerating momentum.</li>
+        </ul>
+
+        <h4>RISKS</h4>
+        <ul>
+            <li>Concentration of leveraged ETFs in the semiconductor space can mechanically amplify downside price movements if sector pullbacks trigger cascading liquidations.</li>
+        </ul>
+    </section>
+
+
+
+    <section class="market-card">
+        <div class="section-title">
+            CREDIT
+        </div>
+
+        <p class="summary">
+            Credit markets display a clear bifurcation between AI-related borrowers and non-AI sectors, even as overall IG debt issuance is well absorbed by institutional investors.
+        </p>
+
+        <h4>KEY VIEWS</h4>
+        <ul>
+            <li>Investment grade bond supply has exceeded $2 trillion, with all-in yields successfully attracting institutional demand despite wider spreads.</li><li>Credit investors show distinct skittishness toward AI-related debt, requiring issuers to pay up to fund capital expenditures.</li><li>Credit markets have generally traded more rationally and tighter compared to the volatility seen in equity and ETF structures.</li>
+        </ul>
+
+        <h4>RISKS</h4>
+        <ul>
+            <li>Heavy debt concentrations in specific rating buckets (such as AA) could pressure spreads and increase issuer-specific funding costs.</li>
+        </ul>
+    </section>
+
+
+
+    <section class="market-card">
+        <div class="section-title">
+            AI / TECHNOLOGY
+        </div>
+
+        <p class="summary">
+            The AI ecosystem is transitioning from hype to practical software monetization and labor-replacement use cases, even as hardware builders face intense geopolitical and competitive headwinds.
+        </p>
+
+        <h4>KEY VIEWS</h4>
+        <ul>
+            <li>Enterprise AI software applications are demonstrating clear return on investment by tackling labor shortages in industries like property management and banking.</li><li>International competitors are actively adapting to export restrictions through resourceful engineering and alternative infrastructure development.</li><li>Massive equity fundraising rounds indicate that the broader AI investment boom remains active despite hardware valuation pullbacks.</li>
+        </ul>
+
+        <h4>RISKS</h4>
+        <ul>
+            <li>Intense bipartisan political scrutiny, potential congressional investigations, and export control friction create persistent regulatory headline risk for major chipmakers.</li>
+        </ul>
+    </section>
+
+
+
+    <section class="market-card">
+        <div class="section-title">
+            COMMODITIES
+        </div>
+
+        <p class="summary">
+            Energy and infrastructure requirements for data centers remain a critical bottleneck, with international competitors potentially holding advantages in rapid power plant construction.
+        </p>
+
+        <h4>KEY VIEWS</h4>
+        <ul>
+            <li>Building out adequate power plants and data center infrastructure is a major logistical challenge for the AI expansion.</li><li>Strategic planning around power and infrastructure development could provide a competitive edge in global AI deployment.</li>
+        </ul>
+
+        <h4>RISKS</h4>
+        <ul>
+            <li>Delays in securing power generation and grid capacity could constrain the physical scaling of advanced AI compute infrastructure.</li>
+        </ul>
+    </section>
+
+
+</div>
+
+
+<section class="card">
+
+    <div class="section-title">
+        CROSS-GUEST CONSENSUS
+    </div>
+
+
+        <div class="insight">
+            <strong>
+                The underlying macroeconomic backdrop and corporate balance sheets remain fundamentally sound, meaning recent market turbulence is driven by positioning and technical factors rather than economic collapse.
+            </strong>
+
+            <div class="small">
+                Guests:
+                Keith Lerner, Truist, Jeanne Sun, Citi Wealth, Peter Oppenheimer, Goldman Sachs, Innes McFee, Oxford Economics
+            </div>
+
+
+        </div>
+
+        <div class="insight">
+            <strong>
+                The semiconductor and AI hardware sectors face significant near-term regulatory, political, and competitive friction that elevates volatility.
+            </strong>
+
+            <div class="small">
+                Guests:
+                Keith Lerner, Truist, George Pollack, Signum Global, Henrietta Treyz, Veda Partners, Peter Tchir, Academy Securities
+            </div>
+
+
+        </div>
+
+
+</section>
+
+
+<section class="card">
+
+    <div class="section-title">
+        CROSS-GUEST CONFLICTS
+    </div>
+
+
+        <div class="conflict">
+            <strong>
+                Federal Reserve Policy Trajectory
+            </strong>
+
+            <div class="conflict-view">
+                <b>VIEW A:</b>
+                The Fed may need to hike interest rates further and maintain an extended high-rate pause due to persistent core inflation inertia and stronger-than-expected economic data.
+
+
+            </div>
+
+            <div class="conflict-view">
+                <b>VIEW B:</b>
+                Growth deceleration and potential AI-related economic shocks could pave the way for a more dovish Federal Reserve and lower yield expectations.
+
+
+            </div>
+
+            <div class="small">
+                The divergence in rate expectations directly impacts fixed-income duration strategies, equity valuation multiples, and foreign exchange currency pairs.
+            </div>
+        </div>
+
+        <div class="conflict">
+            <strong>
+                Sustainability of the AI Investment Boom
+            </strong>
+
+            <div class="conflict-view">
+                <b>VIEW A:</b>
+                Large private equity fundraising rounds and tangible software ROI prove that the AI investment cycle is robust and far from over.
+
+
+            </div>
+
+            <div class="conflict-view">
+                <b>VIEW B:</b>
+                Declining compute prices, cheap alternative international compute, and leveraged ETF structures create severe vulnerability for AI-related hardware and equity holders.
+
+
+            </div>
+
+            <div class="small">
+                Determining whether AI hardware is facing a structural peak or a tactical de-rating dictates capital allocation across growth equities and corporate debt markets.
+            </div>
+        </div>
+
+
+</section>
+
+
+<section class="card">
+
+    <div class="section-title">
+        KEY RISKS
+    </div>
+
+
+        <div class="risk">
+            <div class="risk-title">
+                Escalating regulatory and congressional investigations into semiconductor export controls
+            </div>
+
+            <div>
+                <b>TRIGGER</b>
+                Upcoming congressional hearings, testimonies from commerce officials, or stricter tracking legislation for chips
+            </div>
+
+            <div>
+                <b>IMPACT</b>
+                Heightened volatility and valuation compression for mega-cap semiconductor and AI hardware equities.
+            </div>
+        </div>
+
+        <div class="risk">
+            <div class="risk-title">
+                Mechanical deleveraging in semiconductor-focused leveraged ETFs
+            </div>
+
+            <div>
+                <b>TRIGGER</b>
+                A continuation of downward price momentum in key tech shares
+            </div>
+
+            <div>
+                <b>IMPACT</b>
+                Accelerated cascading liquidations and severe short-term downside pressure across tech-heavy indices.
+            </div>
+        </div>
+
+        <div class="risk">
+            <div class="risk-title">
+                Persistent core inflation forcing a hawkish central bank response
+            </div>
+
+            <div>
+                <b>TRIGGER</b>
+                Stronger-than-expected labor market and wage growth data (such as construction sector gains)
+            </div>
+
+            <div>
+                <b>IMPACT</b>
+                Upward pressure on bond yields, tighter financial conditions, and re-pricing of rate cut expectations.
+            </div>
+        </div>
+
+
+</section>
+
+
+<section class="card">
+
+    <div class="section-title">
+        RESEARCH TAKEAWAYS
+    </div>
+
+    <div class="small">
+        SYSTEM RESEARCH INTERPRETATION
+    </div>
+
+    <br>
+
+    <ul>
+
+        <li class="takeaway-item">
+            <div>
+                Severe multiple contraction in technology and semiconductor stocks has lowered earnings expectations, potentially creating asymmetric upside if results beat pessimistic sentiment.
+            </div>
+
+
+        </li>
+
+        <li class="takeaway-item">
+            <div>
+                Low cross-stock correlations across global equity markets highlight the growing importance of active stock-picking and idiosyncratic analysis over broad market beta.
+            </div>
+
+
+        </li>
+
+        <li class="takeaway-item">
+            <div>
+                Corporate debt markets are exhibiting a clear bifurcation where investors demand higher risk compensation to fund AI-related capital expenditures.
+            </div>
+
+
+        </li>
+
+        <li class="takeaway-item">
+            <div>
+                Long-duration fixed income has proven effective as a portfolio hedge during equity market corrections.
+            </div>
+
+
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="card">
+
+    <div class="section-title">
+        MONITORING IMPLICATIONS
+    </div>
+
+    <div class="small">
+        SYSTEM RESEARCH INTERPRETATION ·
+        not a Bloomberg guest quote.
+    </div>
+
+    <br>
+
+
+        <div class="action">
+            <div class="action-number">
+                1
+            </div>
+
+            <div>
+                <strong>
+                    Monitor regulatory and congressional developments concerning semiconductor export controls and upcoming committee hearings.
+                </strong>
+
+                <p>
+                    Political friction and potential legislative changes introduce unpredictable headline risk and valuation volatility for hardware manufacturers.
+                </p>
+
+                <div class="monitor">
+                    MONITOR →
+                    Schedule of congressional testimonies, Commerce Department announcements, and proposals for stricter chip serial number tracking.
+                </div>
+            </div>
+        </div>
+
+        <div class="action">
+            <div class="action-number">
+                2
+            </div>
+
+            <div>
+                <strong>
+                    Track leveraged ETF positioning and volume flows in the semiconductor sector.
+                </strong>
+
+                <p>
+                    Concentrated retail and institutional leverage can mechanically accelerate downward price moves during sector pullbacks.
+                </p>
+
+                <div class="monitor">
+                    MONITOR →
+                    ETF redemption data, daily trading volumes in leveraged tech funds, and key technical support levels for major chip indices.
+                </div>
+            </div>
+        </div>
+
+        <div class="action">
+            <div class="action-number">
+                3
+            </div>
+
+            <div>
+                <strong>
+                    Observe incoming labor market indicators and core inflation prints against Federal Reserve pricing.
+                </strong>
+
+                <p>
+                    Persistent wage growth and core inflation inertia challenge consensus expectations regarding the timing and extent of future monetary easing.
+                </p>
+
+                <div class="monitor">
+                    MONITOR →
+                    Employment reports, wage growth metrics across competitive sectors like construction, and central bank communication regarding the terminal rate.
+                </div>
+            </div>
+        </div>
+
+        <div class="action">
+            <div class="action-number">
+                4
+            </div>
+
+            <div>
+                <strong>
+                    Evaluate corporate bond issuance pipelines, particularly regarding AI infrastructure financing.
+                </strong>
+
+                <p>
+                    Heavy debt supply and market bifurcation between AI and non-AI credits can influence overall credit spreads and IG bond market absorption.
+                </p>
+
+                <div class="monitor">
+                    MONITOR →
+                    New issue concessions, credit spread differentials between AA and single-A tranches, and institutional demand metrics.
+                </div>
+            </div>
+        </div>
+
+
+</section>
+
+</div>
+
+
+<div class="footer">
+    Independent Market Research Engine · 2026-12-02
+    <br>
+    Independent research project. Not affiliated with or
+    endorsed by Bloomberg. Bloomberg Surveillance is used
+    solely as a source program for research.
+    Bloomberg material is research material, not a trading signal.
+    <br>
+    <a
+        class="footer-link"
+        href="https://petal-chair-9d2.notion.site/Independent-Market-Research-Pipeline-Automated-Evidence-Grounded-Institutional-Market-Research-Sy-3c60169c5b49800bab2cde19b7b74cbb"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        PROJECT OVERVIEW → PORTFOLIO ↗
+    </a>
+
+    <a
+        class="footer-link"
+        href="https://github.com/Sellina95/bloomberg-surveillance-research"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        METHODOLOGY &amp; SOURCE CODE → GITHUB ↗
+    </a>
+</div>
+
+</div>
+
+<script>
+(function () {
+    const control =
+        document.getElementById(
+            "calendarControl"
+        );
+
+    const button =
+        document.getElementById(
+            "calendarButton"
+        );
+
+    if (!control || !button) {
+        return;
+    }
+
+    button.addEventListener(
+        "click",
+        function (event) {
+            event.stopPropagation();
+
+            const open =
+                control.classList.toggle(
+                    "open"
+                );
+
+            button.setAttribute(
+                "aria-expanded",
+                open ? "true" : "false"
+            );
+        }
+    );
+
+    document.addEventListener(
+        "click",
+        function (event) {
+            if (
+                !control.contains(
+                    event.target
+                )
+            ) {
+                control.classList.remove(
+                    "open"
+                );
+
+                button.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+            }
+        }
+    );
+
+    document.addEventListener(
+        "keydown",
+        function (event) {
+            if (event.key === "Escape") {
+                control.classList.remove(
+                    "open"
+                );
+
+                button.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+            }
+        }
+    );
+})();
+</script>
+
+</body>
+
+</html>
