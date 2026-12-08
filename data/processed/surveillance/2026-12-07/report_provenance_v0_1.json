@@ -1,0 +1,1114 @@
+{
+  "schema_version": "report_provenance_v0_1",
+  "report_date": "2026-12-07",
+  "source": {
+    "broadcast_title": "Bloomberg Surveillance 12/7/2026",
+    "broadcast_date": "2026-12-07",
+    "broadcast_date_basis": "title_or_description",
+    "upload_date": "2026-12-08",
+    "video_url": "https://www.youtube.com/watch?v=oMuwg4SxBSY",
+    "provider": "Supadata",
+    "transcript_type": "timestamped_youtube_transcript",
+    "collected_at": "2026-12-08T07:51:27.732132+00:00",
+    "source_mode": "chapter_attributed"
+  },
+  "boundary": "IDENTIFIERS_AND_TIMESTAMPS_ONLY_NO_SOURCE_TEXT",
+  "claims": [
+    {
+      "claim_id": "20261207-U001-C01",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 4,
+          "timestamp_seconds": 372.205
+        },
+        {
+          "segment_id": 5,
+          "timestamp_seconds": 377.276
+        },
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 418.418
+        },
+        {
+          "segment_id": 14,
+          "timestamp_seconds": 423.556
+        },
+        {
+          "segment_id": 15,
+          "timestamp_seconds": 429.695
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U001-C02",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 26,
+          "timestamp_seconds": 468.401
+        },
+        {
+          "segment_id": 27,
+          "timestamp_seconds": 474.54
+        },
+        {
+          "segment_id": 33,
+          "timestamp_seconds": 500.132
+        },
+        {
+          "segment_id": 34,
+          "timestamp_seconds": 503.369
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U001-C03",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 52,
+          "timestamp_seconds": 583.916
+        },
+        {
+          "segment_id": 57,
+          "timestamp_seconds": 604.403
+        },
+        {
+          "segment_id": 58,
+          "timestamp_seconds": 607.506
+        },
+        {
+          "segment_id": 59,
+          "timestamp_seconds": 613.646
+        },
+        {
+          "segment_id": 66,
+          "timestamp_seconds": 642.274
+        },
+        {
+          "segment_id": 68,
+          "timestamp_seconds": 649.482
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U002-C01",
+      "unit_id": 2,
+      "references": [
+        {
+          "segment_id": 2,
+          "timestamp_seconds": 1020.719
+        },
+        {
+          "segment_id": 5,
+          "timestamp_seconds": 1031.997
+        },
+        {
+          "segment_id": 6,
+          "timestamp_seconds": 1034.066
+        },
+        {
+          "segment_id": 7,
+          "timestamp_seconds": 1037.102
+        },
+        {
+          "segment_id": 8,
+          "timestamp_seconds": 1045.277
+        },
+        {
+          "segment_id": 9,
+          "timestamp_seconds": 1052.418
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U002-C02",
+      "unit_id": 2,
+      "references": [
+        {
+          "segment_id": 19,
+          "timestamp_seconds": 1094.46
+        },
+        {
+          "segment_id": 20,
+          "timestamp_seconds": 1098.564
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 1101.733
+        },
+        {
+          "segment_id": 22,
+          "timestamp_seconds": 1104.736
+        },
+        {
+          "segment_id": 23,
+          "timestamp_seconds": 1107.806
+        },
+        {
+          "segment_id": 24,
+          "timestamp_seconds": 1111.977
+        },
+        {
+          "segment_id": 25,
+          "timestamp_seconds": 1115.08
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U002-C03",
+      "unit_id": 2,
+      "references": [
+        {
+          "segment_id": 34,
+          "timestamp_seconds": 1147.846
+        },
+        {
+          "segment_id": 38,
+          "timestamp_seconds": 1160.058
+        },
+        {
+          "segment_id": 40,
+          "timestamp_seconds": 1168.2
+        },
+        {
+          "segment_id": 41,
+          "timestamp_seconds": 1171.27
+        },
+        {
+          "segment_id": 44,
+          "timestamp_seconds": 1180.612
+        },
+        {
+          "segment_id": 45,
+          "timestamp_seconds": 1184.716
+        },
+        {
+          "segment_id": 50,
+          "timestamp_seconds": 1208.307
+        },
+        {
+          "segment_id": 54,
+          "timestamp_seconds": 1221.687
+        },
+        {
+          "segment_id": 55,
+          "timestamp_seconds": 1229.795
+        },
+        {
+          "segment_id": 56,
+          "timestamp_seconds": 1232.831
+        },
+        {
+          "segment_id": 57,
+          "timestamp_seconds": 1237.936
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U003-C01",
+      "unit_id": 3,
+      "references": [
+        {
+          "segment_id": 4,
+          "timestamp_seconds": 1268.6
+        },
+        {
+          "segment_id": 5,
+          "timestamp_seconds": 1271.703
+        },
+        {
+          "segment_id": 7,
+          "timestamp_seconds": 1278.944
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 1295.26
+        },
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 1308.473
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 1345.31
+        },
+        {
+          "segment_id": 22,
+          "timestamp_seconds": 1351.583
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U003-C02",
+      "unit_id": 3,
+      "references": [
+        {
+          "segment_id": 30,
+          "timestamp_seconds": 1383.315
+        },
+        {
+          "segment_id": 31,
+          "timestamp_seconds": 1391.49
+        },
+        {
+          "segment_id": 34,
+          "timestamp_seconds": 1405.904
+        },
+        {
+          "segment_id": 35,
+          "timestamp_seconds": 1410.008
+        },
+        {
+          "segment_id": 36,
+          "timestamp_seconds": 1412.01
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U004-C01",
+      "unit_id": 4,
+      "references": [
+        {
+          "segment_id": 17,
+          "timestamp_seconds": 1991.522
+        },
+        {
+          "segment_id": 18,
+          "timestamp_seconds": 1994.625
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 2008.873
+        },
+        {
+          "segment_id": 23,
+          "timestamp_seconds": 2012.977
+        },
+        {
+          "segment_id": 53,
+          "timestamp_seconds": 2137.368
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U004-C02",
+      "unit_id": 4,
+      "references": [
+        {
+          "segment_id": 30,
+          "timestamp_seconds": 2039.704
+        },
+        {
+          "segment_id": 57,
+          "timestamp_seconds": 2153.818
+        },
+        {
+          "segment_id": 61,
+          "timestamp_seconds": 2170.168
+        },
+        {
+          "segment_id": 62,
+          "timestamp_seconds": 2171.202
+        },
+        {
+          "segment_id": 64,
+          "timestamp_seconds": 2179.477
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U004-C03",
+      "unit_id": 4,
+      "references": [
+        {
+          "segment_id": 94,
+          "timestamp_seconds": 2301.265
+        },
+        {
+          "segment_id": 95,
+          "timestamp_seconds": 2303.301
+        },
+        {
+          "segment_id": 96,
+          "timestamp_seconds": 2309.44
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U005-C01",
+      "unit_id": 5,
+      "references": [
+        {
+          "segment_id": 17,
+          "timestamp_seconds": 2756.353
+        },
+        {
+          "segment_id": 19,
+          "timestamp_seconds": 2767.564
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 2777.808
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U005-C02",
+      "unit_id": 5,
+      "references": [
+        {
+          "segment_id": 30,
+          "timestamp_seconds": 2809.573
+        },
+        {
+          "segment_id": 33,
+          "timestamp_seconds": 2815.712
+        },
+        {
+          "segment_id": 37,
+          "timestamp_seconds": 2825.889
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U005-C03",
+      "unit_id": 5,
+      "references": [
+        {
+          "segment_id": 20,
+          "timestamp_seconds": 2771.635
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 2777.808
+        },
+        {
+          "segment_id": 25,
+          "timestamp_seconds": 2793.123
+        },
+        {
+          "segment_id": 26,
+          "timestamp_seconds": 2795.225
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U006-C01",
+      "unit_id": 6,
+      "references": [
+        {
+          "segment_id": 8,
+          "timestamp_seconds": 3269.165
+        },
+        {
+          "segment_id": 9,
+          "timestamp_seconds": 3272.302
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 3278.408
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U006-C02",
+      "unit_id": 6,
+      "references": [
+        {
+          "segment_id": 18,
+          "timestamp_seconds": 3308.138
+        },
+        {
+          "segment_id": 20,
+          "timestamp_seconds": 3314.244
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 3317.347
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U006-C03",
+      "unit_id": 6,
+      "references": [
+        {
+          "segment_id": 85,
+          "timestamp_seconds": 3573.269
+        },
+        {
+          "segment_id": 86,
+          "timestamp_seconds": 3579.375
+        },
+        {
+          "segment_id": 87,
+          "timestamp_seconds": 3583.446
+        },
+        {
+          "segment_id": 89,
+          "timestamp_seconds": 3593.623
+        },
+        {
+          "segment_id": 97,
+          "timestamp_seconds": 3625.555
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U007-C01",
+      "unit_id": 7,
+      "references": [
+        {
+          "segment_id": 3,
+          "timestamp_seconds": 4085.214
+        },
+        {
+          "segment_id": 4,
+          "timestamp_seconds": 4088.284
+        },
+        {
+          "segment_id": 5,
+          "timestamp_seconds": 4089.285
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U007-C02",
+      "unit_id": 7,
+      "references": [
+        {
+          "segment_id": 17,
+          "timestamp_seconds": 4126.522
+        },
+        {
+          "segment_id": 20,
+          "timestamp_seconds": 4140.803
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 4142.838
+        },
+        {
+          "segment_id": 27,
+          "timestamp_seconds": 4164.326
+        },
+        {
+          "segment_id": 28,
+          "timestamp_seconds": 4167.396
+        },
+        {
+          "segment_id": 29,
+          "timestamp_seconds": 4170.499
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U007-C03",
+      "unit_id": 7,
+      "references": [
+        {
+          "segment_id": 49,
+          "timestamp_seconds": 4242.504
+        },
+        {
+          "segment_id": 50,
+          "timestamp_seconds": 4244.573
+        },
+        {
+          "segment_id": 52,
+          "timestamp_seconds": 4249.678
+        },
+        {
+          "segment_id": 53,
+          "timestamp_seconds": 4253.782
+        },
+        {
+          "segment_id": 54,
+          "timestamp_seconds": 4255.818
+        },
+        {
+          "segment_id": 55,
+          "timestamp_seconds": 4258.921
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U008-C01",
+      "unit_id": 8,
+      "references": [
+        {
+          "segment_id": 4,
+          "timestamp_seconds": 4807.235
+        },
+        {
+          "segment_id": 5,
+          "timestamp_seconds": 4811.339
+        },
+        {
+          "segment_id": 6,
+          "timestamp_seconds": 4814.409
+        },
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 4839.0
+        },
+        {
+          "segment_id": 14,
+          "timestamp_seconds": 4846.208
+        },
+        {
+          "segment_id": 15,
+          "timestamp_seconds": 4849.244
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U008-C02",
+      "unit_id": 8,
+      "references": [
+        {
+          "segment_id": 30,
+          "timestamp_seconds": 4909.471
+        },
+        {
+          "segment_id": 31,
+          "timestamp_seconds": 4916.578
+        },
+        {
+          "segment_id": 32,
+          "timestamp_seconds": 4920.649
+        },
+        {
+          "segment_id": 36,
+          "timestamp_seconds": 4937.999
+        },
+        {
+          "segment_id": 38,
+          "timestamp_seconds": 4949.21
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U008-C03",
+      "unit_id": 8,
+      "references": [
+        {
+          "segment_id": 66,
+          "timestamp_seconds": 5060.555
+        },
+        {
+          "segment_id": 67,
+          "timestamp_seconds": 5066.661
+        },
+        {
+          "segment_id": 68,
+          "timestamp_seconds": 5069.764
+        },
+        {
+          "segment_id": 69,
+          "timestamp_seconds": 5072.834
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U009-C01",
+      "unit_id": 9,
+      "references": [
+        {
+          "segment_id": 0,
+          "timestamp_seconds": 5372.3
+        },
+        {
+          "segment_id": 1,
+          "timestamp_seconds": 5374.335
+        },
+        {
+          "segment_id": 2,
+          "timestamp_seconds": 5378.439
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U009-C02",
+      "unit_id": 9,
+      "references": [
+        {
+          "segment_id": 5,
+          "timestamp_seconds": 5394.889
+        },
+        {
+          "segment_id": 6,
+          "timestamp_seconds": 5400.061
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 5414.208
+        },
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 5427.555
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U009-C03",
+      "unit_id": 9,
+      "references": [
+        {
+          "segment_id": 28,
+          "timestamp_seconds": 5487.014
+        },
+        {
+          "segment_id": 32,
+          "timestamp_seconds": 5501.395
+        },
+        {
+          "segment_id": 33,
+          "timestamp_seconds": 5503.431
+        },
+        {
+          "segment_id": 37,
+          "timestamp_seconds": 5519.78
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U010-C01",
+      "unit_id": 10,
+      "references": [
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 6109.436
+        },
+        {
+          "segment_id": 11,
+          "timestamp_seconds": 6112.539
+        },
+        {
+          "segment_id": 12,
+          "timestamp_seconds": 6116.577
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U010-C02",
+      "unit_id": 10,
+      "references": [
+        {
+          "segment_id": 24,
+          "timestamp_seconds": 6160.621
+        },
+        {
+          "segment_id": 25,
+          "timestamp_seconds": 6162.623
+        },
+        {
+          "segment_id": 27,
+          "timestamp_seconds": 6171.899
+        },
+        {
+          "segment_id": 30,
+          "timestamp_seconds": 6190.45
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U010-C03",
+      "unit_id": 10,
+      "references": [
+        {
+          "segment_id": 42,
+          "timestamp_seconds": 6235.462
+        },
+        {
+          "segment_id": 43,
+          "timestamp_seconds": 6236.463
+        },
+        {
+          "segment_id": 44,
+          "timestamp_seconds": 6241.635
+        },
+        {
+          "segment_id": 118,
+          "timestamp_seconds": 6515.909
+        },
+        {
+          "segment_id": 119,
+          "timestamp_seconds": 6517.944
+        },
+        {
+          "segment_id": 120,
+          "timestamp_seconds": 6522.048
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U011-C01",
+      "unit_id": 11,
+      "references": [
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 6945.138
+        },
+        {
+          "segment_id": 11,
+          "timestamp_seconds": 6949.242
+        },
+        {
+          "segment_id": 12,
+          "timestamp_seconds": 6953.346
+        },
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 6955.448
+        },
+        {
+          "segment_id": 27,
+          "timestamp_seconds": 7017.977
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U011-C02",
+      "unit_id": 11,
+      "references": [
+        {
+          "segment_id": 31,
+          "timestamp_seconds": 7029.222
+        },
+        {
+          "segment_id": 32,
+          "timestamp_seconds": 7036.496
+        },
+        {
+          "segment_id": 33,
+          "timestamp_seconds": 7043.636
+        },
+        {
+          "segment_id": 34,
+          "timestamp_seconds": 7044.637
+        },
+        {
+          "segment_id": 35,
+          "timestamp_seconds": 7047.707
+        },
+        {
+          "segment_id": 36,
+          "timestamp_seconds": 7050.777
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U011-C03",
+      "unit_id": 11,
+      "references": [
+        {
+          "segment_id": 64,
+          "timestamp_seconds": 7165.424
+        },
+        {
+          "segment_id": 65,
+          "timestamp_seconds": 7170.53
+        },
+        {
+          "segment_id": 66,
+          "timestamp_seconds": 7175.601
+        },
+        {
+          "segment_id": 67,
+          "timestamp_seconds": 7179.672
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U012-C01",
+      "unit_id": 12,
+      "references": [
+        {
+          "segment_id": 2,
+          "timestamp_seconds": 7467.092
+        },
+        {
+          "segment_id": 3,
+          "timestamp_seconds": 7471.13
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U012-C02",
+      "unit_id": 12,
+      "references": [
+        {
+          "segment_id": 8,
+          "timestamp_seconds": 7487.446
+        },
+        {
+          "segment_id": 9,
+          "timestamp_seconds": 7490.549
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 7493.552
+        },
+        {
+          "segment_id": 11,
+          "timestamp_seconds": 7496.689
+        },
+        {
+          "segment_id": 12,
+          "timestamp_seconds": 7501.827
+        },
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 7504.93
+        },
+        {
+          "segment_id": 14,
+          "timestamp_seconds": 7510.102
+        },
+        {
+          "segment_id": 15,
+          "timestamp_seconds": 7511.07
+        },
+        {
+          "segment_id": 16,
+          "timestamp_seconds": 7517.276
+        },
+        {
+          "segment_id": 17,
+          "timestamp_seconds": 7520.279
+        },
+        {
+          "segment_id": 18,
+          "timestamp_seconds": 7527.553
+        },
+        {
+          "segment_id": 19,
+          "timestamp_seconds": 7531.624
+        },
+        {
+          "segment_id": 20,
+          "timestamp_seconds": 7536.862
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U012-C03",
+      "unit_id": 12,
+      "references": [
+        {
+          "segment_id": 23,
+          "timestamp_seconds": 7551.01
+        },
+        {
+          "segment_id": 24,
+          "timestamp_seconds": 7556.115
+        },
+        {
+          "segment_id": 25,
+          "timestamp_seconds": 7560.152
+        },
+        {
+          "segment_id": 26,
+          "timestamp_seconds": 7564.223
+        },
+        {
+          "segment_id": 27,
+          "timestamp_seconds": 7568.227
+        },
+        {
+          "segment_id": 28,
+          "timestamp_seconds": 7571.263
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U013-C01",
+      "unit_id": 13,
+      "references": [
+        {
+          "segment_id": 9,
+          "timestamp_seconds": 7623.616
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 7628.687
+        },
+        {
+          "segment_id": 11,
+          "timestamp_seconds": 7632.725
+        },
+        {
+          "segment_id": 14,
+          "timestamp_seconds": 7645.004
+        },
+        {
+          "segment_id": 15,
+          "timestamp_seconds": 7649.108
+        },
+        {
+          "segment_id": 17,
+          "timestamp_seconds": 7659.318
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U013-C02",
+      "unit_id": 13,
+      "references": [
+        {
+          "segment_id": 4,
+          "timestamp_seconds": 7600.125
+        },
+        {
+          "segment_id": 5,
+          "timestamp_seconds": 7603.162
+        },
+        {
+          "segment_id": 25,
+          "timestamp_seconds": 7699.491
+        },
+        {
+          "segment_id": 26,
+          "timestamp_seconds": 7704.563
+        },
+        {
+          "segment_id": 27,
+          "timestamp_seconds": 7709.702
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U014-C01",
+      "unit_id": 14,
+      "references": [
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 8385.243
+        },
+        {
+          "segment_id": 14,
+          "timestamp_seconds": 8389.414
+        },
+        {
+          "segment_id": 21,
+          "timestamp_seconds": 8417.008
+        },
+        {
+          "segment_id": 22,
+          "timestamp_seconds": 8420.145
+        },
+        {
+          "segment_id": 23,
+          "timestamp_seconds": 8424.182
+        },
+        {
+          "segment_id": 30,
+          "timestamp_seconds": 8449.774
+        },
+        {
+          "segment_id": 31,
+          "timestamp_seconds": 8450.775
+        },
+        {
+          "segment_id": 32,
+          "timestamp_seconds": 8455.88
+        },
+        {
+          "segment_id": 33,
+          "timestamp_seconds": 8461.052
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U014-C02",
+      "unit_id": 14,
+      "references": [
+        {
+          "segment_id": 46,
+          "timestamp_seconds": 8513.271
+        },
+        {
+          "segment_id": 48,
+          "timestamp_seconds": 8523.581
+        },
+        {
+          "segment_id": 49,
+          "timestamp_seconds": 8526.618
+        },
+        {
+          "segment_id": 50,
+          "timestamp_seconds": 8532.657
+        },
+        {
+          "segment_id": 51,
+          "timestamp_seconds": 8535.793
+        },
+        {
+          "segment_id": 52,
+          "timestamp_seconds": 8536.794
+        },
+        {
+          "segment_id": 53,
+          "timestamp_seconds": 8540.865
+        },
+        {
+          "segment_id": 54,
+          "timestamp_seconds": 8544.969
+        },
+        {
+          "segment_id": 55,
+          "timestamp_seconds": 8548.006
+        }
+      ]
+    },
+    {
+      "claim_id": "20261207-U014-C03",
+      "unit_id": 14,
+      "references": [
+        {
+          "segment_id": 58,
+          "timestamp_seconds": 8560.184
+        },
+        {
+          "segment_id": 59,
+          "timestamp_seconds": 8562.253
+        },
+        {
+          "segment_id": 60,
+          "timestamp_seconds": 8564.355
+        },
+        {
+          "segment_id": 61,
+          "timestamp_seconds": 8568.426
+        },
+        {
+          "segment_id": 64,
+          "timestamp_seconds": 8578.636
+        },
+        {
+          "segment_id": 65,
+          "timestamp_seconds": 8581.673
+        },
+        {
+          "segment_id": 66,
+          "timestamp_seconds": 8587.812
+        },
+        {
+          "segment_id": 67,
+          "timestamp_seconds": 8592.85
+        },
+        {
+          "segment_id": 68,
+          "timestamp_seconds": 8598.957
+        },
+        {
+          "segment_id": 69,
+          "timestamp_seconds": 8603.027
+        }
+      ]
+    }
+  ]
+}
