@@ -975,6 +975,19 @@
         "report": true,
         "tv": true
       }
+    },
+    {
+      "date": "2026-12-09",
+      "en": {
+        "status": "available",
+        "report": true,
+        "tv": true
+      },
+      "ko": {
+        "status": "available",
+        "report": true,
+        "tv": true
+      }
     }
   ]
 }

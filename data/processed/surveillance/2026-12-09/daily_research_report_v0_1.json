@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-09",
+  "executive_summary": [
+    "The Federal Reserve enacted a unanimous 25 basis point rate increase, establishing a federal funds target range of 4% to 4.25%.",
+    "Economic data points to robust expansion alongside job gains matching workforce growth, though inflation persists above the central bank's targets.",
+    "Financial conditions have tightened selectively for certain businesses and sectors, but broad financial conditions are not currently categorized as tight."
+  ],
+  "macro_themes": [
+    {
+      "theme": "Monetary Policy Tightening and Inflation Persistence",
+      "summary": "The central bank remains focused on curbing elevated price pressures through additional rate hikes, operating against a backdrop of resilient economic activity and steady employment.",
+      "supporting_guests": []
+    }
+  ],
+  "rates_bonds": {
+    "summary": "Fixed income markets are adjusting to the latest 25 basis point rate increase and the Federal Reserve's ongoing commitment to addressing persistent inflation.",
+    "key_views": [
+      "The federal funds rate target has been adjusted to a range of 4% to 4.25% following a unanimous committee decision."
+    ],
+    "risks": [
+      "Potential for further monetary tightening if inflation indicators fail to converge toward target levels."
+    ]
+  },
+  "usd_fx": {
+    "summary": "Foreign exchange markets continue to process the implications of relative interest rate adjustments and ongoing economic resilience in the United States.",
+    "key_views": [],
+    "risks": [
+      "Vulnerability to shifts in yield differentials as global central banks navigate divergent inflation and growth trajectories."
+    ]
+  },
+  "equities": {
+    "summary": "Equity markets face an evolving backdrop characterized by higher borrowing costs and sector-specific tightening in financial conditions.",
+    "key_views": [
+      "Overall financial conditions are not characterized as tight, despite localized constraints experienced by certain firms and sectors."
+    ],
+    "risks": [
+      "Valuation pressures from higher discount rates and potential headwinds to corporate margins from tighter credit access in specific segments."
+    ]
+  },
+  "credit": {
+    "summary": "Credit markets are observing uneven tightening across different business sectors as borrowing costs adjust to higher policy rates.",
+    "key_views": [
+      "Selective tightening has materialized for certain businesses since September, though broad financial conditions remain accommodative relative to historical tightening cycles."
+    ],
+    "risks": [
+      "Credit differentiation across sectors as vulnerable firms absorb the cumulative impact of higher policy rates."
+    ]
+  },
+  "ai_technology": {
+    "summary": "Technology sector dynamics remain intertwined with broader capital expenditure cycles and shifting macroeconomic financing conditions.",
+    "key_views": [],
+    "risks": [
+      "Potential sensitivity of high-multiple technology assets to rising baseline interest rates and selective credit tightening."
+    ]
+  },
+  "commodities": {
+    "summary": "Commodity market trends reflect ongoing resilience in nominal economic activity and persistent inflation inputs.",
+    "key_views": [],
+    "risks": [
+      "Demand fluctuations tied to the pace of economic moderation induced by higher central bank policy rates."
+    ]
+  },
+  "cross_guest_consensus": [],
+  "cross_guest_conflicts": [],
+  "key_risks": [
+    {
+      "risk": "Persistent Inflation Pressures",
+      "trigger": "Monthly inflation prints continuing to print above central bank targets.",
+      "market_impact": "Expectation of prolonged or extended monetary policy tightening, leading to higher volatility across fixed income and equity asset classes."
+    },
+    {
+      "risk": "Selective Credit Strains",
+      "trigger": "Broadening of financial tightening from isolated business sectors to the wider corporate economy.",
+      "market_impact": "Deterioration in credit spreads and increased refinancing risk for lower-rated issuers."
+    }
+  ],
+  "research_takeaways": [
+    "The Federal Reserve's unanimous decision underscores a unified focus on subduing inflation amidst sustained economic robustness.",
+    "The bifurcation between broad financial conditions and localized sector tightening warrants careful monitoring of credit transmission channels."
+  ],
+  "daily_action": [
+    {
+      "action": "Monitor short-end yield curve adjustments and policy rate expectations.",
+      "why": "The Federal Reserve's 25 basis point hike shifts baseline financing costs and reprices short-term debt instruments.",
+      "what_to_monitor": "OIS forward curves, Fed funds futures pricing, and central bank communications regarding terminal rate expectations."
+    },
+    {
+      "action": "Track sector-specific credit spreads and corporate borrowing surveys.",
+      "why": "Evidence indicates selective tightening for certain businesses, which could precursors broader credit differentiation.",
+      "what_to_monitor": "High-yield spread widening, bank lending standards reports, and corporate debt issuance volumes across cyclical versus defensive sectors."
+    }
+  ],
+  "source_mode": "program_level_unattributed"
+}

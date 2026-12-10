@@ -1,0 +1,72 @@
+{
+  "schema_version": "report_provenance_v0_1",
+  "report_date": "2026-12-09",
+  "source": {
+    "broadcast_title": "Bloomberg Surveillance: The Fed Decides 12/9/2026",
+    "broadcast_date": "2026-12-09",
+    "broadcast_date_basis": "title_or_description",
+    "upload_date": "2026-12-10",
+    "video_url": "https://www.youtube.com/watch?v=TscJj3li39Y",
+    "provider": "Supadata",
+    "transcript_type": "timestamped_youtube_transcript",
+    "collected_at": "2026-12-10T10:39:40.430715+00:00",
+    "source_mode": "program_level_unattributed"
+  },
+  "boundary": "IDENTIFIERS_AND_TIMESTAMPS_ONLY_NO_SOURCE_TEXT",
+  "claims": [
+    {
+      "claim_id": "20261209-U001-C01",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 426,
+          "timestamp_seconds": 1568.108
+        },
+        {
+          "segment_id": 427,
+          "timestamp_seconds": 1576.199
+        }
+      ]
+    },
+    {
+      "claim_id": "20261209-U001-C02",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 970,
+          "timestamp_seconds": 3458.371
+        },
+        {
+          "segment_id": 971,
+          "timestamp_seconds": 3461.458
+        },
+        {
+          "segment_id": 972,
+          "timestamp_seconds": 3464.544
+        }
+      ]
+    },
+    {
+      "claim_id": "20261209-U001-C03",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 1067,
+          "timestamp_seconds": 3839.961
+        },
+        {
+          "segment_id": 1068,
+          "timestamp_seconds": 3843.005
+        },
+        {
+          "segment_id": 1095,
+          "timestamp_seconds": 3957.578
+        },
+        {
+          "segment_id": 1096,
+          "timestamp_seconds": 3958.579
+        }
+      ]
+    }
+  ]
+}
