@@ -1,0 +1,96 @@
+{
+  "schema_version": "report_provenance_v0_1",
+  "report_date": "2026-12-11",
+  "source": {
+    "broadcast_title": "Bloomberg Surveillance 12/11/2026",
+    "broadcast_date": "2026-12-11",
+    "broadcast_date_basis": "title_or_description",
+    "upload_date": "2026-12-12",
+    "video_url": "https://www.youtube.com/watch?v=4EELj02WhMY",
+    "provider": "Supadata",
+    "transcript_type": "timestamped_youtube_transcript",
+    "collected_at": "2026-12-11T18:33:00.921899+00:00",
+    "source_mode": "program_level_unattributed"
+  },
+  "boundary": "IDENTIFIERS_AND_TIMESTAMPS_ONLY_NO_SOURCE_TEXT",
+  "claims": [
+    {
+      "claim_id": "20261211-U001-C01",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 7,
+          "timestamp_seconds": 34.034
+        },
+        {
+          "segment_id": 8,
+          "timestamp_seconds": 37.137
+        },
+        {
+          "segment_id": 9,
+          "timestamp_seconds": 38.171
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 42.342
+        }
+      ]
+    },
+    {
+      "claim_id": "20261211-U001-C02",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 12,
+          "timestamp_seconds": 49.549
+        },
+        {
+          "segment_id": 13,
+          "timestamp_seconds": 51.651
+        },
+        {
+          "segment_id": 19,
+          "timestamp_seconds": 73.206
+        },
+        {
+          "segment_id": 20,
+          "timestamp_seconds": 76.276
+        },
+        {
+          "segment_id": 54,
+          "timestamp_seconds": 193.359
+        },
+        {
+          "segment_id": 55,
+          "timestamp_seconds": 196.462
+        }
+      ]
+    },
+    {
+      "claim_id": "20261211-U001-C03",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 75,
+          "timestamp_seconds": 272.639
+        },
+        {
+          "segment_id": 76,
+          "timestamp_seconds": 275.742
+        },
+        {
+          "segment_id": 78,
+          "timestamp_seconds": 284.984
+        },
+        {
+          "segment_id": 79,
+          "timestamp_seconds": 289.088
+        },
+        {
+          "segment_id": 86,
+          "timestamp_seconds": 310.643
+        }
+      ]
+    }
+  ]
+}

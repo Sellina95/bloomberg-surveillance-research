@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-11",
+  "executive_summary": [
+    "Equities approach correction territory as robust economic data and sticky inflation diminish expectations for near-term Federal Reserve monetary relief.",
+    "The artificial intelligence and semiconductor sectors face mounting headwinds, driven by infrastructure bottlenecks, power grid delays, and prospective export control legislation.",
+    "Crude oil prices decline to multi-month lows amid shifting geopolitical dynamics and evolving demand expectations."
+  ],
+  "macro_themes": [
+    {
+      "theme": "Monetary Policy & Inflation Persistence",
+      "summary": "Strong economic indicators and sticky inflation figures continue to challenge market expectations regarding the trajectory of central bank easing.",
+      "supporting_guests": []
+    },
+    {
+      "theme": "AI Infrastructure & Regulatory Headwinds",
+      "summary": "The high-flying technology sector experiences scrutiny and friction as data center builds face power grid constraints and impending export restrictions.",
+      "supporting_guests": []
+    }
+  ],
+  "rates_bonds": {
+    "summary": "Fixed income markets react to resilient labor market reports and sticky inflation prints, prompting a reassessment of future rate cut horizons.",
+    "key_views": [],
+    "risks": [
+      "Prolonged higher-for-longer policy rates due to persistent inflationary pressures."
+    ]
+  },
+  "usd_fx": {
+    "summary": "Foreign exchange markets navigate shifting relative growth differentials and recalibrated central bank policy trajectories.",
+    "key_views": [],
+    "risks": [
+      "Volatility stemming from divergent monetary policy expectations between domestic and international central banks."
+    ]
+  },
+  "equities": {
+    "summary": "Broader equity indices experience sharp selloffs toward correction levels as high valuations meet tighter financial conditions and economic resilience.",
+    "key_views": [
+      "Equities are facing broad downward pressure as hopes for an imminent Federal Reserve reprieve fade."
+    ],
+    "risks": [
+      "Potential earnings revisions in mega-cap technology and growth sectors.",
+      "Escalating regulatory and geopolitical risks impacting multinational corporations."
+    ]
+  },
+  "credit": {
+    "summary": "Credit markets monitor tightening financial conditions and macroeconomic durability.",
+    "key_views": [],
+    "risks": [
+      "Potential spread widening if corporate borrowing costs remain elevated alongside broader market corrections."
+    ]
+  },
+  "ai_technology": {
+    "summary": "The artificial intelligence trade encounters significant friction from infrastructure limitations and legislative hurdles.",
+    "key_views": [
+      "Data center expansion faces tangible delays, highlighted by power grid constraints such as those observed in regional infrastructure reviews.",
+      "Export controls slated for inclusion in legislative packages introduce fresh regulatory uncertainty for semiconductor supply chains."
+    ],
+    "risks": [
+      "Disruptions to capital expenditure timelines for major tech infrastructure projects.",
+      "Retaliatory trade measures impacting global technology supply chains."
+    ]
+  },
+  "commodities": {
+    "summary": "Crude oil benchmarks decline significantly to multi-month lows, influenced by shifting geopolitical risk premiums and demand considerations.",
+    "key_views": [
+      "Brent crude experienced notable downward movement toward multi-month lows, reflecting evolving Middle Eastern geopolitical developments."
+    ],
+    "risks": [
+      "Uncertainty surrounding regional conflict escalations and tanker transit security.",
+      "Potential demand-side softening amid broader economic tightening."
+    ]
+  },
+  "cross_guest_consensus": [],
+  "cross_guest_conflicts": [],
+  "key_risks": [
+    {
+      "risk": "Persistent Inflation & Hawkish Monetary Policy",
+      "trigger": "Subsequent economic prints demonstrating continued labor market strength and sticky price growth.",
+      "market_impact": "Upward pressure on yields and continued valuation compression across growth equities."
+    },
+    {
+      "risk": "Technology Infrastructure & Regulatory Bottlenecks",
+      "trigger": "Enactment of stringent export controls and prolonged utility/grid connection deferrals for data centers.",
+      "market_impact": "Downward revisions to tech capital expenditure utility and semiconductor earnings growth."
+    }
+  ],
+  "research_takeaways": [
+    "Market participants must balance underlying economic resilience against the reality of tighter financial conditions and delayed rate cuts.",
+    "Infrastructure constraints (such as power grid bottlenecks) are transforming from theoretical bottlenecks into physical limitations for the artificial intelligence buildout."
+  ],
+  "daily_action": [
+    {
+      "action": "Monitor macroeconomic data releases for persistence in inflation metrics and labor market tightness.",
+      "why": "Market pricing of monetary policy remains highly sensitive to incoming economic data surprises.",
+      "what_to_monitor": "Consumer and producer price indices, employment reports, and Federal Reserve communications."
+    },
+    {
+      "action": "Track regulatory and infrastructure developments affecting the technology sector.",
+      "why": "Export controls and power grid capacity constraints directly impact the operational timelines of key market leaders.",
+      "what_to_monitor": "Legislative updates regarding trade restrictions, NDAA provisions, and regional power authority infrastructure decisions."
+    }
+  ],
+  "source_mode": "program_level_unattributed"
+}
