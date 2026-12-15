@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-15",
+  "executive_summary": [
+    "The Federal Reserve faces heightened risks of over-tightening as it pursues restrictive policies to bring persistent inflation down.",
+    "Capital-intensive growth and technology sectors encounter margin and valuation pressures driven by rising funding costs and real interest rates.",
+    "Potential investment rotation opportunities emerge in rate-sensitive sectors, including small-cap equities and real estate."
+  ],
+  "macro_themes": [
+    {
+      "theme": "Monetary Policy and Over-Tightening Risks",
+      "summary": "The bond market indicates growing conviction that the Federal Reserve will maintain restrictive policy measures to secure lower inflation, raising concerns about potential economic over-tightening.",
+      "supporting_guests": [
+        "Brent Schutte - Northwestern Mutual Wealth MGMT"
+      ]
+    },
+    {
+      "theme": "Equity Market Leadership and Sector Rotation",
+      "summary": "Higher real interest rates increase funding costs for capital-heavy, interest-rate-sensitive areas, prompting a potential rotation toward small-cap equities and real estate.",
+      "supporting_guests": [
+        "Brent Schutte - Northwestern Mutual Wealth MGMT"
+      ]
+    }
+  ],
+  "rates_bonds": {
+    "summary": "Fixed-income markets reflect expectations of sustained central bank tightening aimed at subduing inflation.",
+    "key_views": [
+      "Bond market pricing indicates growing confidence in the Federal Reserve's commitment to restrictive policy actions."
+    ],
+    "risks": [
+      "Risks of economic over-tightening if policy remains restrictive for an extended duration."
+    ]
+  },
+  "usd_fx": {
+    "summary": "No specific foreign exchange commentary or evidence provided in the research units.",
+    "key_views": [],
+    "risks": []
+  },
+  "equities": {
+    "summary": "Rising real interest rates are increasing funding costs for capital-intensive sectors, challenging concentrated leadership and favoring rate-sensitive segments.",
+    "key_views": [
+      "Capital-intensive and interest-rate-sensitive technology and growth areas face profitability and funding squeezes from higher real rates.",
+      "Small-cap equities and real estate stand to benefit as real rates decline and policy dynamics shift."
+    ],
+    "risks": [
+      "Vulnerability in mega-cap growth and technology names due to heavy reliance on expensive capital and debt."
+    ]
+  },
+  "credit": {
+    "summary": "Higher funding costs are increasing debt and equity financing expenses for capital-dependent entities.",
+    "key_views": [
+      "Escalating funding expenses are placing operational and financial pressure on debt-reliant organizations."
+    ],
+    "risks": [
+      "Increased borrowing costs threaten the capital expenditure plans of debt-dependent businesses."
+    ]
+  },
+  "ai_technology": {
+    "summary": "The technology sector's ongoing infrastructure build-out faces headwinds from rising capital costs.",
+    "key_views": [
+      "Technology infrastructure development requires substantial debt and equity funding, making it vulnerable to expensive real interest rates."
+    ],
+    "risks": [
+      "Sustained high funding costs could constrain capital-intensive technology investments and development cycles."
+    ]
+  },
+  "commodities": {
+    "summary": "No specific commodities commentary or evidence provided in the research units.",
+    "key_views": [],
+    "risks": []
+  },
+  "cross_guest_consensus": [],
+  "cross_guest_conflicts": [],
+  "key_risks": [
+    {
+      "risk": "Monetary policy over-tightening",
+      "trigger": "Aggressive or prolonged Federal Reserve tightening in response to sticky inflation data",
+      "market_impact": "Broad economic deceleration and increased distress for interest-rate-sensitive sectors"
+    },
+    {
+      "risk": "Escalating funding pressures on capital-heavy sectors",
+      "trigger": "Sustained high real interest rates and tightening credit conditions",
+      "market_impact": "Margin compression and valuation contraction for capital-intensive growth and technology names"
+    }
+  ],
+  "research_takeaways": [
+    "Monetary policy restrictiveness is shifting market dynamics away from concentrated, interest-rate-insensitive growth leadership.",
+    "Small-cap equities and real estate present alternative allocation opportunities as beneficiaries of easing real rates."
+  ],
+  "daily_action": [
+    {
+      "action": "Monitor real interest rate trajectories and Federal Reserve communications regarding policy restrictiveness.",
+      "why": "Higher real rates directly impact the funding costs of capital-intensive growth and technology sectors.",
+      "what_to_monitor": "Real yields, central bank guidance, and economic data releases concerning inflation persistence."
+    },
+    {
+      "action": "Track relative performance breadth between mega-cap technology and small-cap equities.",
+      "why": "Shifting capital costs can catalyze market rotation toward rate-sensitive segments like small caps and real estate.",
+      "what_to_monitor": "Small-cap index performance relative to large-cap tech benchmarks and borrowing cost indicators."
+    }
+  ]
+}
