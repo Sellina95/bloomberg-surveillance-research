@@ -1,0 +1,80 @@
+{
+  "schema_version": "report_provenance_v0_1",
+  "report_date": "2026-12-17",
+  "source": {
+    "broadcast_title": "Bloomberg Surveillance 12/17/2026",
+    "broadcast_date": "2026-12-17",
+    "broadcast_date_basis": "title_or_description",
+    "upload_date": "2026-12-18",
+    "video_url": "https://www.youtube.com/watch?v=naJBiznjkVo",
+    "provider": "Supadata",
+    "transcript_type": "timestamped_youtube_transcript",
+    "collected_at": "2026-12-18T05:42:15.835637+00:00",
+    "source_mode": "program_level_unattributed"
+  },
+  "boundary": "IDENTIFIERS_AND_TIMESTAMPS_ONLY_NO_SOURCE_TEXT",
+  "claims": [
+    {
+      "claim_id": "20261217-U001-C01",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 2390,
+          "timestamp_seconds": 8223.709
+        },
+        {
+          "segment_id": 2391,
+          "timestamp_seconds": 8227.43
+        },
+        {
+          "segment_id": 2392,
+          "timestamp_seconds": 8232.11
+        },
+        {
+          "segment_id": 2395,
+          "timestamp_seconds": 8243.82
+        }
+      ]
+    },
+    {
+      "claim_id": "20261217-U001-C02",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 504,
+          "timestamp_seconds": 1749.05
+        },
+        {
+          "segment_id": 506,
+          "timestamp_seconds": 1754.99
+        },
+        {
+          "segment_id": 507,
+          "timestamp_seconds": 1759.4
+        },
+        {
+          "segment_id": 2462,
+          "timestamp_seconds": 8495.96
+        }
+      ]
+    },
+    {
+      "claim_id": "20261217-U001-C03",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 2438,
+          "timestamp_seconds": 8405.68
+        },
+        {
+          "segment_id": 2439,
+          "timestamp_seconds": 8410.6
+        },
+        {
+          "segment_id": 2451,
+          "timestamp_seconds": 8457.95
+        }
+      ]
+    }
+  ]
+}

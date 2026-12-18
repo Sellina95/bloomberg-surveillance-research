@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "schema_version": "daily_research_report_ko_v0_1",
+  "language": "ko",
+  "source_report": "data/processed/surveillance/2026-12-17/daily_research_report_v0_1.json",
+  "source_report_sha256": "76dfb05cf2d1b460195841258bd9e23d2c4dd14464af4dbfe7e586c12dc5b05c",
+  "translation_model": "gemini-3.5-flash-lite",
+  "translation_policy": {
+    "research_regeneration": false,
+    "provenance_mutation": false,
+    "structure_preserved": true,
+    "guest_attribution_preserved": true,
+    "numeric_values_preserved": true
+  },
+  "report": {
+    "date": "2026-12-17",
+    "executive_summary": [
+      "중국을 겨냥한 첨단 반도체 수출 통제에 대한 현 행정부의 집행을 비판하는 의회(Capitol Hill) 내 초당적 입장이 강화되고 있습니다.",
+      "동남아시아 우회 경로를 통한 산업 규모의 첨단 반도체 기술 유출 증거는 의회의 심사와 집행 누수에 대한 우려를 고조시켰습니다.",
+      "입법 동향은 의회가 대중국 미국 경제, 무역, 투자 정책에 대해 더 큰 통제권을 행사하여, 행정부의 재량권을 법적 의무로 대체할 가능성을 시사합니다."
+    ],
+    "macro_themes": [
+      {
+        "theme": "지정학 및 무역 규제 압박",
+        "summary": "무역 집행 및 기술 유출과 관련한 의회 내 초당적 갈등 고조는 국경 간 상거래를 위한 더욱 공격적이고 입법 주도적인 규제 환경으로의 전환을 보여줍니다.",
+        "supporting_guests": []
+      }
+    ],
+    "rates_bonds": {
+      "summary": "프로그램 방송분에서는 국채 금리나 채권 시장에 대한 전용 논의가 다뤄지지 않았습니다.",
+      "key_views": [],
+      "risks": []
+    },
+    "usd_fx": {
+      "summary": "프로그램 방송분에서는 외환 시장이나 통화 가치에 대한 전용 논의가 다뤄지지 않았습니다.",
+      "key_views": [],
+      "risks": []
+    },
+    "equities": {
+      "summary": "주식 시장의 영향은 국제 공급망과 국경 간 무역 제한에 노출된 기술 섹터 참여자들의 높아진 규제 및 컴플라이언스 리스크에 초점을 맞추고 있습니다.",
+      "key_views": [
+        {
+          "view": "입법부가 더 엄격한 수출 통제를 추진함에 따라 반도체 제조업체와 기술 하드웨어 기업들은 잠재적인 밸류에이션 압축과 컴플라이언스 마찰에 직면해 있습니다.",
+          "evidence_basis": "첨단 칩 선적에 관한 의회의 비판과 예상되는 입법 개입."
+        }
+      ],
+      "risks": [
+        "고가 기술 제품에 대한 국제 시장 접근을 제한하는 잠재적 입법 개편.",
+        "더 엄격한 집행 메커니즘에서 비롯되는 컴플라이언스 비용 증가 및 운영상 마찰."
+      ]
+    },
+    "credit": {
+      "summary": "프로그램 방송분에서는 신용 시장이나 회사채 스프레드에 대한 전용 논의가 다뤄지지 않았습니다.",
+      "key_views": [],
+      "risks": []
+    },
+    "ai_technology": {
+      "summary": "AI 하드웨어 인프라와 첨단 반도체 공급망은 보고된 우회 경로와 더 엄격한 감독을 요구하는 초당적 목소리로 인해 규제 역풍이 거세지고 있습니다.",
+      "key_views": [
+        {
+          "view": "첨단 AI 칩 수출은 지역 무역 경로의 문서화된 취약성과 집행 공백으로 인해 입법자들의 주요 초점으로 남아 있습니다.",
+          "evidence_basis": "이전 기간 동안 상당한 물량의 밀수 기술 및 반도체 우회를 강조한 보고서."
+        }
+      ],
+      "risks": [
+        "엄격한 수출 집행 및 2차 시장 조스로 인해 발생하는 공급망 차질.",
+        "주요 AI 칩 설계 기업들의 주요 국제 시장에서의 매출 성장 잠재적 제약."
+      ]
+    },
+    "commodities": {
+      "summary": "프로그램 방송분에서는 원자재 시장에 대한 전용 논의가 다뤄지지 않았습니다.",
+      "key_views": [],
+      "risks": []
+    },
+    "cross_guest_consensus": [],
+    "cross_guest_conflicts": [],
+    "key_risks": [
+      {
+        "risk": "첨단 기술에 대한 보다 엄격한 법정 무역 제한",
+        "trigger": "행정부의 집행 재량권을 무력화하는 강경한 초당적 법안 통과",
+        "market_impact": "해외 노출이 있는 기술 기업들의 수익 줄기 압축 및 컴플라이언스 부담 증가"
+      },
+      {
+        "risk": "양자 간 무역 긴장 고조",
+        "trigger": "지역 공급망 경로 및 우회에 대한 공격적인 규제 단속",
+        "market_impact": "글로벌 기술 하드웨어 주식 및 국경 간 공급망 전반의 변동성 확대"
+      }
+    ],
+    "research_takeaways": [
+      "의회는 수출 통제 집행에 대해 더 강경한 입장으로 수렴하고 있으며, 유연한 행정부에 대한 의존의 종결을 시사하고 있습니다.",
+      "동남아시아 중개인을 포함한 집행 누수는 무역 정책의 입법 개입에 대한 구체적인 동기를 제공했습니다.",
+      "규제 컴플라이언스가 행정적 지침에서 엄격한 심사를 받는 입법적 의무로 전환됨에 따라 기술 공급망은 구조적 조정에 직면해 있습니다."
+    ],
+    "daily_action": [
+      {
+        "action": "무역 정책 및 수출 통제 개정과 관련된 입법 일정 및 위원회 청문회를 모니터링합니다.",
+        "why": "의회의 초당적 합의는 기술 수출 컴플라이언스에 영향을 미치는 법적 변경의 가능성을 높입니다.",
+        "what_to_monitor": "반도체 무역 관련 입법 초안, 주요 의회 위원회의 성명, 지역 공급망 경로를 겨냥한 집행 메커니즘 업데이트."
+      }
+    ],
+    "source_mode": "program_level_unattributed"
+  }
+}
