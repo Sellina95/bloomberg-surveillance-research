@@ -1,0 +1,108 @@
+{
+  "schema_version": "report_provenance_v0_1",
+  "report_date": "2026-12-24",
+  "source": {
+    "broadcast_title": "Stocks pare gains after final inflation print of the year",
+    "broadcast_date": "2026-12-24",
+    "broadcast_date_basis": "official_full_show_upload_date",
+    "upload_date": "2026-12-24",
+    "video_url": "https://www.youtube.com/watch?v=IXu_MdQNONQ",
+    "provider": "Supadata",
+    "transcript_type": "timestamped_youtube_transcript",
+    "collected_at": "2026-12-24T02:52:20.049522+00:00",
+    "source_mode": "program_level_unattributed"
+  },
+  "boundary": "IDENTIFIERS_AND_TIMESTAMPS_ONLY_NO_SOURCE_TEXT",
+  "claims": [
+    {
+      "claim_id": "20261224-U001-C01",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 8,
+          "timestamp_seconds": 36.036
+        },
+        {
+          "segment_id": 9,
+          "timestamp_seconds": 41.207
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 46.312
+        },
+        {
+          "segment_id": 11,
+          "timestamp_seconds": 49.349
+        },
+        {
+          "segment_id": 33,
+          "timestamp_seconds": 131.264
+        },
+        {
+          "segment_id": 34,
+          "timestamp_seconds": 136.369
+        },
+        {
+          "segment_id": 35,
+          "timestamp_seconds": 137.403
+        }
+      ]
+    },
+    {
+      "claim_id": "20261224-U001-C02",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 85,
+          "timestamp_seconds": 322.655
+        },
+        {
+          "segment_id": 152,
+          "timestamp_seconds": 583.015
+        },
+        {
+          "segment_id": 153,
+          "timestamp_seconds": 588.12
+        },
+        {
+          "segment_id": 154,
+          "timestamp_seconds": 591.157
+        },
+        {
+          "segment_id": 1827,
+          "timestamp_seconds": 7291.117
+        },
+        {
+          "segment_id": 1828,
+          "timestamp_seconds": 7298.224
+        }
+      ]
+    },
+    {
+      "claim_id": "20261224-U001-C03",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 502,
+          "timestamp_seconds": 1951.883
+        },
+        {
+          "segment_id": 546,
+          "timestamp_seconds": 2108.706
+        },
+        {
+          "segment_id": 547,
+          "timestamp_seconds": 2113.778
+        },
+        {
+          "segment_id": 718,
+          "timestamp_seconds": 2816.68
+        },
+        {
+          "segment_id": 719,
+          "timestamp_seconds": 2821.785
+        }
+      ]
+    }
+  ]
+}
