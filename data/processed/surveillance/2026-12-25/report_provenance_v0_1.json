@@ -1,0 +1,124 @@
+{
+  "schema_version": "report_provenance_v0_1",
+  "report_date": "2026-12-25",
+  "source": {
+    "broadcast_title": "Stocks edge higher following US-China trade truce extension",
+    "broadcast_date": "2026-12-25",
+    "broadcast_date_basis": "official_full_show_upload_date",
+    "upload_date": "2026-12-25",
+    "video_url": "https://www.youtube.com/watch?v=gv04_aSCzGs",
+    "provider": "Supadata",
+    "transcript_type": "timestamped_youtube_transcript",
+    "collected_at": "2026-12-25T06:37:56.118090+00:00",
+    "source_mode": "program_level_unattributed"
+  },
+  "boundary": "IDENTIFIERS_AND_TIMESTAMPS_ONLY_NO_SOURCE_TEXT",
+  "claims": [
+    {
+      "claim_id": "20261225-U001-C01",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 7,
+          "timestamp_seconds": 30.83
+        },
+        {
+          "segment_id": 8,
+          "timestamp_seconds": 31.865
+        },
+        {
+          "segment_id": 9,
+          "timestamp_seconds": 38.004
+        },
+        {
+          "segment_id": 10,
+          "timestamp_seconds": 40.04
+        },
+        {
+          "segment_id": 11,
+          "timestamp_seconds": 43.143
+        },
+        {
+          "segment_id": 15,
+          "timestamp_seconds": 59.392
+        },
+        {
+          "segment_id": 16,
+          "timestamp_seconds": 60.427
+        },
+        {
+          "segment_id": 17,
+          "timestamp_seconds": 67.6
+        }
+      ]
+    },
+    {
+      "claim_id": "20261225-U001-C02",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 50,
+          "timestamp_seconds": 205.939
+        },
+        {
+          "segment_id": 51,
+          "timestamp_seconds": 206.973
+        },
+        {
+          "segment_id": 52,
+          "timestamp_seconds": 211.01
+        },
+        {
+          "segment_id": 53,
+          "timestamp_seconds": 216.115
+        },
+        {
+          "segment_id": 54,
+          "timestamp_seconds": 219.219
+        },
+        {
+          "segment_id": 130,
+          "timestamp_seconds": 527.026
+        },
+        {
+          "segment_id": 131,
+          "timestamp_seconds": 530.129
+        },
+        {
+          "segment_id": 135,
+          "timestamp_seconds": 546.345
+        },
+        {
+          "segment_id": 136,
+          "timestamp_seconds": 548.347
+        }
+      ]
+    },
+    {
+      "claim_id": "20261225-U001-C03",
+      "unit_id": 1,
+      "references": [
+        {
+          "segment_id": 72,
+          "timestamp_seconds": 295.762
+        },
+        {
+          "segment_id": 73,
+          "timestamp_seconds": 300.967
+        },
+        {
+          "segment_id": 74,
+          "timestamp_seconds": 303.002
+        },
+        {
+          "segment_id": 97,
+          "timestamp_seconds": 401.3
+        },
+        {
+          "segment_id": 98,
+          "timestamp_seconds": 404.437
+        }
+      ]
+    }
+  ]
+}
