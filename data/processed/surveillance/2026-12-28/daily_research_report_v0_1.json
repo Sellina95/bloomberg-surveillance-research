@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-28",
+  "executive_summary": [
+    "Equity markets enter the new year with a constructive, earnings-backed outlook, though systemic risks surrounding AI infrastructure concentration, trade tensions, and energy shocks require careful risk management.",
+    "Geopolitical flashpoints in the Western Hemisphere have introduced fresh supply chain and defense anxieties, contrasting with views that recent military actions remain isolated events.",
+    "Enterprise IT spending is undergoing a notable rotation away from traditional software toward mandatory cybersecurity upgrades, while consumer resilience persists across diverse income brackets despite lingering inflation and borrowing cost pressures."
+  ],
+  "macro_themes": [
+    {
+      "theme": "AI Infrastructure Buildout and Concentration Risks",
+      "summary": "While corporate spending and enterprise demand for AI models continue to expand, observers highlight growing systemic vulnerabilities from massive capital expenditures, interdependent supply chains, and potential chip export restrictions.",
+      "supporting_guests": [
+        "Dan Farley, US Bank Asset Management",
+        "Daniel Newman, Futurum Group",
+        "Deepika Sharma, Northern Trust Asset Management",
+        "Jessica Noviskis, Marquette Associates",
+        "Anurag Rana"
+      ]
+    },
+    {
+      "theme": "Geopolitical Realities and Trade Policy Shocks",
+      "summary": "Escalating trade frictions with China—particularly concerning rare earth supplies and semiconductor export curbs—alongside regional military actions, introduce persistent volatility and supply chain vulnerabilities.",
+      "supporting_guests": [
+        "George Pollack, Signum Global",
+        "Daniel Newman, Futurum Group",
+        "Tyler Kendall",
+        "Norman Roule, CSIS"
+      ]
+    },
+    {
+      "theme": "Consumer Resilience and Sector Rotations",
+      "summary": "Shoppers remain anxiously resilient by prioritizing value across income tiers, prompting shifts in retail marketing outlays and driving enterprise IT budget allocations away from legacy software toward cybersecurity.",
+      "supporting_guests": [
+        "Anurag Rana",
+        "Dana Telsey, Telsey Advisory Group",
+        "John Lovallo, UBS"
+      ]
+    }
+  ],
+  "rates_bonds": {
+    "summary": "Bonds are acting as an effective portfolio diversifier and stabilizer against equity risk, with intermediate Treasuries providing a buffer as investors monitor potential Federal Reserve policy reactions to inflation and energy supply dynamics.",
+    "key_views": [
+      "Bonds continue to work as a reliable global diversifier alongside equity allocations.",
+      "Potential spikes in oil prices and inflation remain key variables influencing the broader path of central bank interest rate policies."
+    ],
+    "risks": [
+      "Energy price shocks could re-accelerate inflation metrics and push interest rate expectations higher.",
+      "Untethered bond yields could increase broader cross-asset volatility."
+    ]
+  },
+  "usd_fx": {
+    "summary": "Geopolitical escalations and safe-haven demand tend to support the U.S. dollar, while global trade friction introduces cross-currency volatility.",
+    "key_views": [
+      "Safe-haven inflows are reinforced by regional geopolitical conflicts and trade uncertainties.",
+      "Export controls and potential retaliatory tariffs maintain underlying currency and trade friction."
+    ],
+    "risks": [
+      "Unanticipated geopolitical resolutions could quickly unwind safe-haven currency premiums."
+    ]
+  },
+  "equities": {
+    "summary": "Equity markets carry a constructive fundamental outlook into the new year driven by expanding margins and solid earnings growth, though high market concentration and unpriced AI infrastructure risks demand vigilance.",
+    "key_views": [
+      "Earnings growth, strong corporate cash flows, and expanding margins support a positive baseline for equities.",
+      "Diversification across multiple layers of the AI ecosystem and alternative asset classes helps mitigate single-stock concentration risks."
+    ],
+    "risks": [
+      "Overly optimistic market sentiment may underestimate the systemic interconnectedness of AI capital expenditures.",
+      "Geopolitical retaliation, such as restrictions on rare earth minerals, threatens domestic technology industries."
+    ]
+  },
+  "credit": {
+    "summary": "Private credit and direct lending continue to offer alternative structural diversification for institutional portfolios as traditional equity markets face valuation and concentration checks.",
+    "key_views": [
+      "Private credit and direct lending structures provide alternative yield and risk dispersion profiles.",
+      "Private equity markets remain heavily reliant on continuation vehicles and secondary liquidity solutions rather than traditional public exits."
+    ],
+    "risks": [
+      "Extended holding periods and heavy reliance on secondary continuation vehicles in private equity could constrain liquidity."
+    ]
+  },
+  "ai_technology": {
+    "summary": "Enterprise spending on frontier models and cloud infrastructure remains robust, but software providers face revenue growth deceleration as IT budgets pivot toward mandatory cybersecurity deployments.",
+    "key_views": [
+      "Enterprise customers continue to expand commitments toward AI infrastructure and foundational models despite regulatory and existential risk narratives.",
+      "Traditional software booking growth is slowing as IT spending rotates toward critical cybersecurity upgrades to counter broad-based automated threats."
+    ],
+    "risks": [
+      "Chip export bans and potential data center construction delays represent fundamental operational risks to technology backlogs.",
+      "Intensifying trade retaliation involving rare earth elements could halt domestic hardware supply chains."
+    ]
+  },
+  "commodities": {
+    "summary": "Energy supply dynamics and rare earth mineral availability are critical focal points, with potential disruptions threatening inflation paths and high-tech manufacturing.",
+    "key_views": [
+      "Fragile energy supply chains and geopolitical tensions in the Middle East create underappreciated risks for oil price spikes.",
+      "China's dominance over rare earth supplies serves as a potent retaliatory leverage point against Western trade restrictions."
+    ],
+    "risks": [
+      "Sudden supply restrictions on critical manufacturing materials could paralyze domestic tech hardware production.",
+      "Renewed energy shocks could complicate broader inflation and monetary policy trajectories."
+    ]
+  },
+  "cross_guest_consensus": [
+    {
+      "view": "AI infrastructure expansion and enterprise adoption remain foundational growth drivers, though accompanied by significant capital expenditure risks and supply chain dependencies.",
+      "guests": [
+        "Dan Farley, US Bank Asset Management",
+        "Daniel Newman, Futurum Group",
+        "Deepika Sharma, Northern Trust Asset Management",
+        "Jessica Noviskis, Marquette Associates",
+        "Anurag Rana"
+      ]
+    },
+    {
+      "view": "Geopolitical trade tensions, particularly concerning US-China technology restrictions and supply chain vulnerabilities, present ongoing market risks.",
+      "guests": [
+        "George Pollack, Signum Global",
+        "Daniel Newman, Futurum Group",
+        "Tyler Kendall",
+        "Norman Roule, CSIS"
+      ]
+    }
+  ],
+  "cross_guest_conflicts": [
+    {
+      "topic": "Outlook for Regional Geopolitical Conflict Escalation",
+      "view_a": "Military actions in regions like Cuba are part of a broader foreign policy push that could see follow-on strikes and prolonged regional friction.",
+      "view_b": "Military actions targeting specific capabilities are likely one-off events, as targeted nations lack major allies and have little incentive to prolong conflict.",
+      "why_it_matters": "Diverging views on military follow-through impact how investors price regional risk premiums, defense sector allocations, and safe-haven asset demand."
+    },
+    {
+      "topic": "Market Optimism vs. Structural Risk Pricing",
+      "view_a": "Markets are supported by solid corporate earnings, expanding margins, and resilient consumer fundamentals that justify a constructive outlook.",
+      "view_b": "Markets exhibit excessive optimism, overlooking the unpriced systemic interconnectedness and financial risks of massive AI capital expenditures.",
+      "why_it_matters": "Contrasting interpretations of market valuation levels dictate whether portfolios should maintain aggressive equity exposure or rotate toward defensive alternatives."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Rare Earth Supply Retaliation",
+      "trigger": "Enforcement of stricter semiconductor export controls and trade curbs against China.",
+      "market_impact": "Potential halt of domestic technology and manufacturing industries dependent on imported rare earth materials."
+    },
+    {
+      "risk": "AI Infrastructure Capex Interconnectedness Shock",
+      "trigger": "Unexpected delays in data center completions or lower-than-anticipated monetization of frontier AI models.",
+      "market_impact": "Broad equity drawdown driven by unappreciated systemic links across technology and financial sectors."
+    },
+    {
+      "risk": "Energy-Driven Inflation Spike",
+      "trigger": "Geopolitical disruption in key energy corridors leading to surging oil prices.",
+      "market_impact": "Upward pressure on inflation metrics, forcing a reassessment of Federal Reserve easing expectations and higher bond yields."
+    }
+  ],
+  "research_takeaways": [
+    "Fundamental earnings strength and margin expansion underpin a constructive equity outlook for the upcoming year, but require careful balancing against structural AI spending risks.",
+    "Enterprise IT budget allocations are actively rotating: legacy software providers face growth headwinds, while cybersecurity and critical infrastructure enjoy improving fundamentals.",
+    "Geopolitical flashpoints in trade, technology, and regional security demand robust portfolio diversification through bonds, real assets, and structured private credit."
+  ],
+  "daily_action": [
+    {
+      "action": "Monitor enterprise software booking trends and IT budget reallocations toward cybersecurity.",
+      "why": "Shifting corporate spending priorities are compressing growth multiples for traditional software vendors while favoring security providers.",
+      "what_to_monitor": "Enterprise survey data, software contract renewal rates, and cybersecurity sector order books."
+    },
+    {
+      "action": "Track developments in U.S.-China trade relations regarding rare earth export restrictions and semiconductor curbs.",
+      "why": "Retaliatory trade measures directly threaten domestic technology manufacturing supply chains and hardware margins.",
+      "what_to_monitor": "Official trade policy announcements, critical mineral export data, and semiconductor inventory levels."
+    },
+    {
+      "action": "Observe energy market dynamics and Middle Eastern geopolitical stability indicators.",
+      "why": "Unanticipated crude oil price movements can rapidly alter inflation expectations and influence central bank policy paths.",
+      "what_to_monitor": "OPEC output decisions, regional shipping transit updates, and energy futures curves."
+    }
+  ]
+}
