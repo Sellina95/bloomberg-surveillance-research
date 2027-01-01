@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-31",
+  "executive_summary": [
+    "Equities face potential headwinds and heightened volatility in early 2027 as market expectations for Federal Reserve rate hikes clash with policy tightening aimed at subduing sticky inflation.",
+    "Structural market fragilities, shrinking drawdown recovery windows, and hidden correlations in options markets increase susceptibility to rapid systemic selloffs.",
+    "Consumer resilience remains mixed: while travel and premium spending hold firm, everyday affordability constraints, elevated vehicle prices, and rising credit delinquencies exert pressure on lower-tier households."
+  ],
+  "macro_themes": [
+    {
+      "theme": "Inflation, Monetary Policy, and Financial Conditions",
+      "summary": "Tighter financial conditions and expectations of additional Fed rate hikes are creating a challenging backdrop for risk assets as sticky inflation forces central bank vigilance.",
+      "supporting_guests": [
+        "Cameron Dawson, NewEdge Wealth",
+        "Elizabeth Renter, Life360"
+      ]
+    },
+    {
+      "theme": "Consumer Resilience vs. Affordability Strain",
+      "summary": "Consumers continue to absorb higher travel and service costs, yet cumulative inflation and high absolute price levels constrain everyday affordability, leading to rising credit stress for vulnerable households.",
+      "supporting_guests": [
+        "Sean Cudahy, The Points Guy",
+        "Elizabeth Renter, Life360",
+        "David Welch"
+      ]
+    },
+    {
+      "theme": "Geopolitical and Trade Policy Pressures",
+      "summary": "Geopolitical tensions around energy corridors and legislative barriers restricting foreign vehicle imports shape strategic industrial planning and trade considerations.",
+      "supporting_guests": [
+        "Col. Wayne Sanders (Ret.)",
+        "David Welch"
+      ]
+    }
+  ],
+  "rates_bonds": {
+    "summary": "Treasury yields, particularly the two-year tenor, indicate that rate hike expectations may carry upside risk, pointing to further liquidity drainage and tighter borrowing conditions.",
+    "key_views": [
+      "The two-year Treasury yield nearing new highs suggests the Federal Reserve may implement more than two rate hikes.",
+      "Higher yields and sustained monetary tightening continue to enforce strict financial conditions on the broader economy."
+    ],
+    "risks": [
+      "Potential for aggressive rate trajectory pricing to shock short-duration fixed income and increase corporate borrowing costs."
+    ]
+  },
+  "usd_fx": {
+    "summary": "Foreign exchange dynamics remain tied to relative interest rate differentials and evolving geopolitical risk premiums.",
+    "key_views": [
+      "Persistently higher U.S. yields relative to peers reinforce macroeconomic support for dollar-denominated assets."
+    ],
+    "risks": [
+      "Escalating geopolitical conflicts could trigger sudden shifts in global liquidity flows and safe-haven currency demand."
+    ]
+  },
+  "equities": {
+    "summary": "Equities face a tug-of-war between strong corporate earnings and discounted secular valuations on one side, and aggressive Fed tightening, option-market fragilities, and margin pressures on the other.",
+    "key_views": [
+      "Sharply rising equity markets risk clashing with Federal Reserve policy goals of tightening financial conditions.",
+      "While mega-cap tech valuations have compressed due to heavy capital expenditures, long-term consensus earnings forecasts remain unadjusted.",
+      "Secular growth stories and discounted valuations offer attractive entry points for disciplined capital allocation despite near-term volatility."
+    ],
+    "risks": [
+      "Shrinking recovery windows during drawdowns and systematic options strategies amplify the risk of rapid, contagion-driven selloffs."
+    ]
+  },
+  "credit": {
+    "summary": "Credit markets show divergence between asset-holding households maintaining financial health and heavily constrained borrowers experiencing rising delinquency balances.",
+    "key_views": [
+      "Rising shares of consumer loan balances moving into delinquency highlight mounting stress among non-asset-holding households.",
+      "Heavy capital expenditure cycles in technology are leading to negative free cash flows, increasing reliance on external funding."
+    ],
+    "risks": [
+      "Deteriorating credit performance among lower-income consumers could spill over into broader consumer-dependent credit portfolios."
+    ]
+  },
+  "ai_technology": {
+    "summary": "Artificial intelligence infrastructure buildouts represent a multi-trillion-dollar secular trend extending well into the next decade, though heavy capital outlays pressure near-term free cash flows.",
+    "key_views": [
+      "AI infrastructure investment spans data centers, power grids, and utilities, making broad-based sector diversification essential.",
+      "Semiconductor and AI valuations have compressed, but long-term revenue and earnings projections remain elevated."
+    ],
+    "risks": [
+      "Persistent negative free cash flows from aggressive capital expenditure could trigger valuation reassessments if monetization timelines slip."
+    ]
+  },
+  "commodities": {
+    "summary": "Energy markets remain acutely sensitive to geopolitical developments in the Middle East and potential supply disruptions.",
+    "key_views": [
+      "Geopolitical flashpoints and military strikes introduce ongoing volatility risks to global crude oil supplies and shipping routes.",
+      "Subsidized industrial inputs for foreign manufacturing continue to distort global metal and commodity cost structures."
+    ],
+    "risks": [
+      "Potential naval blockades or regional escalation could cause sharp spikes in energy prices, reigniting broader inflationary pressures."
+    ]
+  },
+  "cross_guest_consensus": [
+    {
+      "view": "Consumers demonstrate surprising resilience in discretionary spending areas like travel despite cumulative macroeconomic pressures.",
+      "guests": [
+        "Sean Cudahy, The Points Guy",
+        "Elizabeth Renter, Life360"
+      ]
+    },
+    {
+      "view": "Secular growth themes like artificial intelligence and infrastructure investments are multi-year structural trends that cannot be easily avoided by investors.",
+      "guests": [
+        "Amy Wu Silverman, RBC Capital Markets",
+        "Sylvia Jablonski, Defiance ETFs"
+      ]
+    }
+  ],
+  "cross_guest_conflicts": [
+    {
+      "topic": "Equity Market Outlook and Valuation Attractiveness",
+      "view_a": "Equities face significant headwinds and volatility from Federal Reserve policy tightening and unadjusted high earnings estimates.",
+      "view_b": "Equities present a compelling bull case for 2027 driven by strong underlying earnings and discounted valuations on secular growth stories.",
+      "why_it_matters": "Contrasting views on whether current valuations offer a sustainable entry point or a dangerous trap ahead of potential macro tightening."
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Systemic Contagion and Compressed Volatility Windows",
+      "trigger": "A sudden market drawdown occurring within the compressed four-day recovery window.",
+      "market_impact": "Rapid unwinding of systematic options strategies and hidden cross-sector correlations leading to cascading selloffs."
+    },
+    {
+      "risk": "Geopolitical Energy Disruption",
+      "trigger": "Escalation of military conflicts involving key Middle Eastern energy exporters.",
+      "market_impact": "Immediate spikes in crude oil prices, upward pressure on sovereign yields, and broader shocks to global risk sentiment."
+    },
+    {
+      "risk": "Consumer Delinquency Expansion",
+      "trigger": "Persistent affordability strains and higher borrowing costs eroding household liquidity.",
+      "market_impact": "Broad pressure on consumer discretionary sectors, retail earnings, and credit asset performance."
+    }
+  ],
+  "research_takeaways": [
+    "Market participants must navigate a complex interplay between aggressive monetary policy tightening and resilient consumer demand in select sectors.",
+    "Options market fragility and shrinking drawdown recovery timelines necessitate agile risk management strategies rather than passive holding.",
+    "Long-term capital allocation continues to favor foundational technology and energy infrastructure buildouts, provided balance sheet and cash flow risks are carefully monitored."
+  ],
+  "daily_action": [
+    {
+      "action": "Monitor two-year Treasury yield levels and incoming inflation prints for indications of extended Federal Reserve rate hike paths.",
+      "why": "Higher yields directly influence financial conditions, valuation multiples, and equity market volatility.",
+      "what_to_monitor": "Two-year Treasury yield movements past recent highs, core inflation indicators, and central bank communications."
+    },
+    {
+      "action": "Track options market correlation metrics and short-duration volatility pricing for signs of systemic fragility.",
+      "why": "Shrinking drawdown recovery windows increase the speed and severity of potential cross-asset contagion.",
+      "what_to_monitor": "Implied correlation indexes, systematic options hedging flows, and rapid intraday liquidity shifts."
+    },
+    {
+      "action": "Observe consumer credit delinquency trends and retail inventory levels across discretionary and automotive sectors.",
+      "why": "Growing affordability strain and rising inventory overhang signal potential margin compression and pricing pressure.",
+      "what_to_monitor": "Auto inventory reports, credit card delinquency data, and corporate discount announcements."
+    }
+  ]
+}
